@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 500" fill="none" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="title description">
+  <title id="title">DAO SCANS on Linux and AWS</title>
+  <desc id="description">The Linux VPS runs Caddy, Next.js and SQLite. Litestream replicates SQLite changes to Amazon S3 every ten seconds. Separately, CloudFront delivers chapter images from S3 to web and Android readers.</desc>
+  <defs>
+    <pattern id="grid" width="74" height="37" patternUnits="userSpaceOnUse">
+      <path d="M0 18.5 37 0 74 18.5 37 37Z" stroke="#98e5c9" stroke-width=".65"/>
+    </pattern>
+    <radialGradient id="fade">
+      <stop offset=".26" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+    <mask id="ground"><ellipse cx="340" cy="265" rx="395" ry="242" fill="url(#fade)"/></mask>
+    <pattern id="hatch" width="4" height="4" patternUnits="userSpaceOnUse">
+      <path d="M0 4 4 0" stroke="#a7ffd6" stroke-width=".7"/>
+    </pattern>
+    <pattern id="vent" width="6" height="24" patternUnits="userSpaceOnUse">
+      <path d="M2 6v12" stroke="#65ad8e" stroke-width="2"/>
+    </pattern>
+    <g id="base" stroke-width="1.5" stroke="#83c6aa">
+      <path d="M-79 0v12L0 51.5 79 12V0" fill="#153a32"/>
+      <path d="M0 39.5v12L79 12V0Z" fill="url(#hatch)"/>
+      <path d="M-79 0 0-39.5 79 0 0 39.5Z" fill="#244a40"/>
+    </g>
+    <g id="server" stroke-width="1.7" stroke="#a2ebc8">
+      <path d="M-100 0v31L0 81l100-50V0" fill="#20483e"/>
+      <path d="M0 50 100 0v31L0 81Z" fill="#102b27"/>
+      <path d="M-100 0 0-50 100 0 0 50Z" fill="#3e7260"/>
+      <path d="M-100 0 0-50 100 0 0 50Z" fill="url(#hatch)" opacity=".42"/>
+      <g transform="matrix(1 .5 0 1 -100 0)" stroke="none">
+        <rect x="9" y="10" width="43" height="11" rx="2" fill="#0d2724"/>
+        <path d="M14 15.5h13" stroke="#a3f9bf" stroke-width="4"/>
+        <circle cx="76" cy="15.5" r="3.2" fill="#a3f9bf"/><circle cx="87" cy="15.5" r="3.2" fill="#a3f9bf"/>
+      </g>
+      <rect transform="skewY(-26.565)" x="9" y="57" width="83" height="15" stroke="none" fill="url(#vent)"/>
+    </g>
+    <g id="bucket" stroke="#b0f7ce" stroke-width="1.6">
+      <path d="M-48-66-37-6a37 16 0 0 0 74 0l11-60Z" fill="#275748"/>
+      <path d="m-48-66 11 60q2 10 19 13l-6-61Z" fill="#133a31" stroke="none"/>
+      <path d="m48-66-11 60q-2 10-19 13l6-61Z" fill="url(#hatch)" stroke="none"/>
+      <ellipse cy="-65" rx="48" ry="20" fill="#a5f7c2"/>
+      <ellipse cy="-65" rx="38" ry="14" stroke="#316953" fill="#102f2b"/>
+      <path d="M-45-52a45 20 0 0 0 90 0" opacity=".5"/>
+    </g>
+    <path id="upload" d="m185 197 151-75"/>
+    <path id="media" d="m372 122 180 90"/>
+    <path id="read" d="M552 245v156"/>
+    <path id="sync" d="m157 283 199 99"/>
+    <path id="arrow" d="M-7-5 5 0-7 5Z" fill="currentColor"/>
+    <style>
+      text { font-family: ui-monospace, 'Liberation Mono', monospace; font-size: 21px; fill: #e5fff1; }
+      .note { font-size: 18px; fill: #b3cfbf; }
+      .packet { stroke-dasharray: 6 112; animation: flow 3s linear infinite; }
+      @keyframes flow { to { stroke-dashoffset: -118; } }
+      @media (prefers-reduced-motion: reduce) { .packet { animation: none; } }
+    </style>
+  </defs>
+
+  <rect width="680" height="500" fill="url(#grid)" mask="url(#ground)" opacity=".28"/>
+  <g stroke="#83c4a8" opacity=".6">
+    <path d="M85 111h10m-5-5v10m547-56h10m-5-5v10M343 269h10m-5-5v10M120 424h10m-5-5v10"/>
+  </g>
+
+  <!-- The media path and the off-site SQLite copy are independent. -->
+  <g stroke="#a0edbc" stroke-width="2">
+    <use href="#upload"/><use href="#media"/><use href="#read"/>
+    <use href="#sync" stroke="#a1ceec" stroke-dasharray="5 6"/>
+  </g>
+  <g color="#a0edbc">
+    <use href="#arrow" transform="translate(258 161) rotate(-26.6)"/>
+    <use href="#arrow" transform="translate(459 165.5) rotate(26.6)"/>
+    <use href="#arrow" transform="translate(552 319) rotate(90)"/>
+    <use href="#arrow" transform="translate(245 327) rotate(26.6)" color="#a1ceec"/>
+  </g>
+  <g stroke="#f5fff6" stroke-width="4" class="packet">
+    <use href="#upload"/><use href="#media"/><use href="#read"/><use href="#sync"/>
+  </g>
+
+  <!-- Linux VPS -->
+  <g transform="translate(128 160)">
+    <use href="#server" y="78"/><use href="#server" y="39"/><use href="#server"/>
+    <path d="M-100 0 0-50 100 0 0 50Z" fill="#a3f9bf" stroke="#c9ffdf" stroke-width="1.8"/>
+    <g transform="matrix(1 .5 -1 .5 0 0)" stroke="#11342d">
+      <rect x="-35" y="-29" width="70" height="58" rx="6" stroke-width="2.5"/>
+      <path d="m-18-10 12 10-12 10m22 0h15" stroke-width="5"/>
+    </g>
+  </g>
+  <path d="M43 77h92l42 21v30" stroke="#97bcae"/>
+  <circle cx="177" cy="128" r="3" fill="#aeffce"/>
+  <text x="43" y="65">Linux VPS</text>
+  <g text-anchor="middle">
+    <text x="128" y="355">Caddy · Next.js</text>
+    <text class="note" x="128" y="381">SQLite WAL</text>
+  </g>
+
+  <!-- S3 media storage -->
+  <g transform="translate(356 117)">
+    <use href="#base"/><use href="#bucket"/>
+    <g transform="translate(0 -15)" stroke="#d2ffe4" stroke-width="1.6">
+      <rect x="-13" y="-10" width="26" height="19" rx="2"/>
+      <path d="m-11 6 7-7 5 4 4-4 6 6"/>
+      <circle cx="5" cy="-5" r="1.4" fill="#d2ffe4"/>
+    </g>
+    <text text-anchor="middle" y="82">AWS S3</text>
+    <text text-anchor="middle" class="note" y="107">Media</text>
+  </g>
+
+  <!-- AWS distribution -->
+  <g transform="translate(552 224)">
+    <use href="#base" transform="scale(1.1)"/>
+    <g transform="translate(0 -54)" stroke="#bcfbd1" stroke-width="1.7">
+      <circle r="57" fill="#194136"/>
+      <ellipse rx="30" ry="57"/>
+      <path d="M0-57V57M-57 0H57M-47-32Q0-15 47-32M-47 32Q0 15 47 32"/>
+      <ellipse rx="77" ry="23" transform="rotate(-28)" stroke="#a2f9bf" stroke-width="2.5"/>
+      <circle cx="64" cy="-38" r="5.5" fill="#a3f9bf"/>
+      <circle cx="-48" cy="44" r="4" fill="#a3f9bf"/>
+    </g>
+    <text text-anchor="middle" y="-137">CloudFront</text>
+  </g>
+  <g transform="translate(552 402)" stroke="#bcfbd1" stroke-width="2.1">
+    <rect x="-56" y="-42" width="92" height="61" rx="5" fill="#16362e"/>
+    <path d="M-55 6H34M-17 20l-2 11m16-11 2 11m-28 1H9"/>
+    <path d="M-28-28h13v22h-13zm19 0H8v10H-9zM-9-13H8v7H-9Z" fill="#a3f9bf" stroke="none"/>
+    <rect x="21" y="-25" width="33" height="58" rx="5" fill="#0e1e1d"/>
+    <path d="M33-19h9M35 27h5" stroke-width="2.8"/>
+    <rect x="27" y="-12" width="21" height="31" rx="1" fill="#a3f9bf" opacity=".6" stroke="none"/>
+  </g>
+  <text text-anchor="middle" x="552" y="470">Web + Android</text>
+
+  <!-- Off-site backup -->
+  <g transform="translate(356 373)">
+    <use href="#base"/>
+    <g stroke="#bfe3fe" stroke-width="1.7">
+      <path d="M-48-65-37-6a37 16 0 0 0 74 0l11-59Z" fill="#244657"/>
+      <path d="m48-65-11 59q-2 10-19 13l6-61Z" fill="url(#hatch)" stroke="none"/>
+      <ellipse cy="-65" rx="48" ry="20" fill="#b1defa"/>
+      <ellipse cy="-65" rx="38" ry="14" stroke="#477897" fill="#142d37"/>
+      <path d="M-45-52a45 20 0 0 0 90 0" opacity=".5"/>
+      <ellipse cy="-22" rx="12" ry="4"/>
+      <path d="M-12-22v14a12 4 0 0 0 24 0v-14m-24 7a12 4 0 0 0 24 0"/>
+    </g>
+    <text text-anchor="middle" y="77">S3 backup</text>
+    <text class="note" text-anchor="middle" y="101">Litestream · 10s</text>
+  </g>
+</svg>

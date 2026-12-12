@@ -373,69 +373,71 @@ h1 span:first-child { display: block; }
     padding: 32px;
     color: var(--ink);
 }
-.dao-screens { position: relative; width: min(100%,410px); padding-block: 10px 55px; direction: ltr; }
+.dao-screens { position: relative; width: min(100%, 540px); padding: 0 0 64px; direction: ltr; }
 .web-mockup {
-    width: 85%;
-    height: 240px;
-    background: #0d1117;
-    border-radius: 12px;
-    border: 1px solid rgba(0, 0, 0, 0.08);
-    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12);
+    width: 94%;
+    background: #0a090f;
+    border-radius: 14px;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    box-shadow: 0 24px 48px rgba(0, 0, 0, 0.24);
     overflow: hidden;
     position: relative;
     transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 .project-card-premium:hover .web-mockup {
-    transform: translateY(-8px) rotate(-1deg);
+    transform: translateY(-8px) rotate(-0.8deg);
 }
 
 .mockup-bar {
-    height: 24px;
-    background: rgba(0, 0, 0, 0.05);
+    height: 26px;
+    background: #14121c;
     display: flex;
     align-items: center;
     gap: 6px;
     padding-left: 12px;
-    border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
 }
 
 .mockup-bar span {
-    width: 6px;
-    height: 6px;
+    width: 7px;
+    height: 7px;
     border-radius: 50%;
-    background: rgba(0, 0, 0, 0.2);
+    background: rgba(255, 255, 255, 0.24);
 }
 
 .mockup-img {
     width: 100%;
-    height: calc(100% - 24px);
+    height: auto;
+    display: block;
     object-fit: cover;
 }
 
 .mobile-mockup {
-    width: 110px;
-    height: 220px;
-    background: #000;
-    border: 3px solid #111;
-    border-radius: 18px;
+    width: 128px;
+    aspect-ratio: 540 / 1140;
+    background: #09080f;
+    border: 3px solid #1a1824;
+    border-radius: 20px;
     position: absolute;
-    bottom: 20px;
-    right: 5%;
-    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+    bottom: 0;
+    right: 0;
+    box-shadow: 0 20px 44px rgba(0, 0, 0, 0.34);
     overflow: hidden;
     z-index: 5;
     transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 .project-card-premium:hover .mobile-mockup {
-    transform: translateY(-12px) rotate(2deg) scale(1.02);
+    transform: translateY(-10px) rotate(1.5deg) scale(1.03);
 }
 
 .mobile-mockup-img {
     width: 100%;
     height: 100%;
     object-fit: cover;
+    object-position: top center;
+    display: block;
 }
 
 /* Project diagrams use the same flow direction in both languages. */
@@ -1208,9 +1210,9 @@ html[dir="rtl"] .node b, .stack dd { font-family: 'Geist',sans-serif; }
     .metric-label { font-size: .79rem; }
     .metric-value { font-size: 1.04rem; }
     .premium-project-metrics { gap: 18px 10px; }
-    .dao-screens { padding-bottom: 35px; }
-    .web-mockup { height: 200px; }
-    .mobile-mockup { width: 30%; height: auto; aspect-ratio: 1/2; right: 0; bottom: 0; }
+    .dao-screens { padding-bottom: 44px; }
+    .web-mockup { width: 92%; }
+    .mobile-mockup { width: 28%; height: auto; aspect-ratio: 540 / 1140; right: 0; bottom: 0; }
     .branches { gap: 8px; }
     .branches::after { width: calc(50% + 4px); }
     .branches .node b { font-size: .85rem; }

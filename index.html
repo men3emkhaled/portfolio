@@ -3,20 +3,51 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Men3em | Software & DevOps Engineer</title>
-    <meta name="description" content="Portfolio of a Software & DevOps Engineer — building web apps, cloud systems, and smart automation bots.">
+    <title>Abdelmoneim Khaled (Men3em) | Software &amp; DevOps Engineer</title>
+    <meta name="description" content="Portfolio of Abdelmoneim Khaled (Men3em) — Software & DevOps Engineer specializing in backend systems, cloud & Linux infrastructure, full-stack platforms, and real-time automation.">
+    <link rel="canonical" href="https://men3emdev.vercel.app/">
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+    <meta name="theme-color" content="#0e1e1d">
+
+    <!-- Open Graph / Social Sharing -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://men3emdev.vercel.app/">
+    <meta property="og:title" content="Abdelmoneim Khaled (Men3em) | Software & DevOps Engineer">
+    <meta property="og:description" content="Backend systems, Linux & AWS cloud infrastructure, full-stack web/mobile platforms, and real-time automation engines.">
+    <meta property="og:image" content="https://men3emdev.vercel.app/assets/og-cover.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Abdelmoneim Khaled (Men3em) | Software & DevOps Engineer">
+    <meta name="twitter:description" content="Backend systems, Linux & AWS cloud infrastructure, full-stack web/mobile platforms, and real-time automation engines.">
+    <meta name="twitter:image" content="https://men3emdev.vercel.app/assets/og-cover.png">
+
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Abdelmoneim Khaled",
+      "alternateName": "Men3em",
+      "jobTitle": "Software & DevOps Engineer",
+      "url": "https://men3emdev.vercel.app/",
+      "email": "mailto:men3emofficial@gmail.com",
+      "address": { "@type": "PostalAddress", "addressCountry": "EG" },
+      "sameAs": [
+        "https://github.com/men3emkhaled",
+        "https://www.linkedin.com/in/abdelmoneim-khaled-5547b4391/",
+        "https://t.me/men3emk"
+      ]
+    }
+    </script>
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Almarai:wght@300;400;700;800&family=Geist:wght@300;400;500;700;800&family=Inter:wght@300;400;600;700;900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
-    <!-- React and ReactDOM for Dynamic Showcase Hub -->
-    <script src="https://unpkg.com/react@18/umd/react.production.min.js" crossorigin></script>
-    <script src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js" crossorigin></script>
 </head>
 <body class="mahadeva-theme loading">
 
-<!-- Preloader / Intro Screen -->
-<div class="preloader" id="preloader">
+<!-- Preloader / Intro Screen (Fast dismiss on load) -->
+<div class="preloader" id="preloader" aria-hidden="true">
     <div class="preloader-inner">
         <span class="preloader-brand">men3em</span>
         <div class="preloader-bar"><div class="preloader-bar-fill"></div></div>
@@ -28,15 +59,15 @@
     <div class="header-inner">
         <a href="#home" class="logo" data-i18n="logo">men3em</a>
         <div class="nav-controls">
-            <nav class="nav">
+            <nav class="nav" aria-label="Primary">
                 <a href="#home" class="nav-link active" data-i18n="nav_home">HOME</a>
                 <a href="#about" class="nav-link" data-i18n="nav_about">ABOUT</a>
                 <a href="#work" class="nav-link" data-i18n="nav_work">WORK</a>
                 <a href="#services" class="nav-link" data-i18n="nav_services">SERVICES</a>
                 <a href="#contact" class="nav-link" data-i18n="nav_contact">CONTACT</a>
             </nav>
-            <button id="lang-toggle" class="lang-btn">AR</button>
-            <button class="menu-toggle" id="menu-toggle" aria-label="Toggle Menu">
+            <button id="lang-toggle" class="lang-btn" type="button" aria-label="Switch Language">AR</button>
+            <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Toggle Menu" aria-expanded="false">
                 <span class="bar bar-top"></span>
                 <span class="bar bar-bottom"></span>
             </button>
@@ -46,7 +77,7 @@
 
 <!-- Mobile Navigation Menu Overlay -->
 <div class="mobile-menu-overlay" id="mobile-menu">
-    <nav class="mobile-nav">
+    <nav class="mobile-nav" aria-label="Mobile Navigation">
         <a href="#home" class="mobile-nav-link" data-i18n="nav_home">HOME</a>
         <a href="#about" class="mobile-nav-link" data-i18n="nav_about">ABOUT</a>
         <a href="#work" class="mobile-nav-link" data-i18n="nav_work">WORK</a>
@@ -60,15 +91,13 @@
 
     <!-- ──────────── [SECTION 1] HERO (DARK STICKY) ──────────── -->
     <section id="home" class="hero-section sticky-section" dir="ltr">
-        <!-- Interactive Pixel Grid Engine Canvas/Container -->
-        <div class="pixel-grid" id="pixel-grid-container">
+        <div class="pixel-grid" id="pixel-grid-container" aria-hidden="true">
             <div class="pixel-column"></div>
             <div class="pixel-column"></div>
             <div class="pixel-column"></div>
             <div class="pixel-column"></div>
         </div>
 
-        <!-- Floating Geometric Shapes -->
         <div class="geo-shapes" aria-hidden="true">
             <div class="geo-shape shape-1"></div>
             <div class="geo-shape shape-2"></div>
@@ -84,33 +113,46 @@
 
         <div class="hero-body hero-body-centered">
             <div class="hero-text-wrapper hero-text-centered">
+                <div class="availability-pill">
+                    <span class="availability-dot" aria-hidden="true"></span>
+                    <span data-i18n="hero_availability">Available for Backend &amp; DevOps Roles</span>
+                </div>
+
                 <h1 class="hero-title-main hero-title-centered">
                     <span class="title-reveal" data-i18n="hero_title_1">CODE</span>
                     <span class="title-reveal text-accent-blue" data-i18n="hero_title_2">INTEGRATE</span>
                     <span class="title-reveal text-accent-green" data-i18n="hero_title_3">SCALE</span>
                 </h1>
-                
+
                 <div class="hero-desc-wrapper hero-desc-centered">
                     <p class="hero-desc-para" data-i18n="hero_desc">
-                        Full-stack engineer turning ideas into production-ready systems — from responsive web apps and mobile clients to cloud infrastructure and smart integrations.
+                        Software &amp; DevOps Engineer building production-grade backend systems, AWS &amp; Linux infrastructure, full-stack platforms, and real-time automation engines.
                     </p>
                 </div>
 
-                <div class="hero-cta-wrapper hero-cta-centered">
-                    <a href="#contact" class="pixel-btn">
+                <div class="hero-cta-wrapper hero-cta-centered hero-cta-group">
+                    <a href="#work" class="pixel-btn">
+                        <span data-i18n="hero_cta_work">VIEW PROJECTS</span>
+                        <span class="btn-arrow">↗</span>
+                    </a>
+                    <a href="#contact" class="pixel-btn btn-outline">
                         <span data-i18n="hero_cta">LET'S CONTACT</span>
                         <span class="btn-arrow">↗</span>
+                    </a>
+                    <!-- Ready for CV PDF: set CV_URL in script.js to activate -->
+                    <a href="#" id="cv-download-btn" class="pixel-btn btn-outline" target="_blank" rel="noopener noreferrer" hidden>
+                        <span data-i18n="hero_cta_cv">DOWNLOAD CV</span>
+                        <span class="btn-arrow">↓</span>
                     </a>
                 </div>
             </div>
         </div>
 
-        <!-- Scroll Down Indicator -->
-        <div class="scroll-indicator">
+        <div class="scroll-indicator" aria-hidden="true">
             <div class="scroll-mouse">
                 <div class="scroll-wheel"></div>
             </div>
-            <span class="scroll-text">SCROLL</span>
+            <span class="scroll-text" data-i18n="scroll_hint">SCROLL</span>
         </div>
     </section>
 
@@ -118,251 +160,248 @@
     <div class="about-scroll-wrapper">
         <section id="about" class="about-section">
             <div class="section-bg-cream"></div>
-        
-        <div class="container about-container">
-            <p class="section-label" data-i18n="about_label">{ABOUT ME}</p>
-            
-            <div class="about-grid">
-                <div class="about-content-left">
-                    <p class="about-paragraph" data-i18n="about_text">
-                        I am a Software and DevOps Engineer with practical experience in building websites, mobile apps using Flutter/Dart, and smart automation systems/bots. I transform complex ideas into stable, fast, and scalable software solutions.
-                    </p>
-                    <div class="about-action">
-                        <a href="#contact" class="pixel-btn btn-dark">
-                            <span data-i18n="about_cta">LET'S CONTACT</span>
-                            <span class="btn-arrow">↗</span>
-                        </a>
+
+            <div class="container about-container">
+                <p class="section-label" data-i18n="about_label">{ABOUT ME}</p>
+
+                <div class="about-grid">
+                    <div class="about-content-left">
+                        <p class="about-paragraph" data-i18n="about_text">
+                            I'm Abdelmoneim Khaled (Men3em), a Software and DevOps Engineer focused on turning complex ideas into resilient production systems — from Next.js &amp; mobile platforms and FastAPI backends to Linux eBPF/QoS networking, AWS cloud infrastructure, and real-time automation bots.
+                        </p>
+                        <div class="about-action">
+                            <a href="#contact" class="pixel-btn btn-dark">
+                                <span data-i18n="about_cta">LET'S CONTACT</span>
+                                <span class="btn-arrow">↗</span>
+                            </a>
+                            <a href="https://github.com/men3emkhaled" target="_blank" rel="noopener noreferrer" class="pixel-btn btn-dark-outline">
+                                <span>GITHUB</span>
+                                <span class="btn-arrow">↗</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="about-interactive-right">
+                        <div class="tech-radar-viewport" aria-label="Core Technologies Radar">
+                            <div class="radar-center">
+                                <div class="radar-pulse"></div>
+                                <span class="radar-core-text">DEVOPS</span>
+                            </div>
+                            <div class="radar-ring ring-1"></div>
+                            <div class="radar-ring ring-2"></div>
+                            <div class="radar-ring ring-3"></div>
+
+                            <div class="radar-node" style="top: 8%;  left: 50%;"><span>Python</span></div>
+                            <div class="radar-node" style="top: 25%; left: 88%;"><span>Next.js</span></div>
+                            <div class="radar-node" style="top: 68%; left: 92%;"><span>Docker</span></div>
+                            <div class="radar-node" style="top: 90%; left: 50%;"><span>AWS</span></div>
+                            <div class="radar-node" style="top: 68%; left: 8%;"><span>PostgreSQL</span></div>
+                            <div class="radar-node" style="top: 25%; left: 12%;"><span>Linux</span></div>
+                        </div>
                     </div>
                 </div>
 
-                <div class="about-interactive-right">
-                    <!-- Concentric Tech Radar -->
-                    <div class="tech-radar-viewport">
-                        <div class="radar-center">
-                            <div class="radar-pulse"></div>
-                            <span class="radar-core-text">DEV</span>
+                <!-- Stats Highlight Cards -->
+                <div class="stats-marquee-wrapper">
+                    <div class="stats-grid">
+                        <div class="stat-card">
+                            <div class="stat-card-inner">
+                                <h3 class="stat-number" data-t="9" data-suffix="+">0</h3>
+                                <span class="stat-title" data-i18n="stat_proj">PRODUCTION PROJECTS</span>
+                            </div>
                         </div>
-                        <div class="radar-ring ring-1"></div>
-                        <div class="radar-ring ring-2"></div>
-                        <div class="radar-ring ring-3"></div>
-
-                        <!-- Orbiting Nodes — manually positioned for visual balance -->
-                        <div class="radar-node" style="top: 8%;  left: 50%;">  <span>Flutter</span></div>
-                        <div class="radar-node" style="top: 25%; left: 88%;"> <span>Python</span></div>
-                        <div class="radar-node" style="top: 68%; left: 92%;"> <span>Docker</span></div>
-                        <div class="radar-node" style="top: 90%; left: 50%;"> <span>AWS</span></div>
-                        <div class="radar-node" style="top: 68%; left: 8%;">  <span>Dart</span></div>
-                        <div class="radar-node" style="top: 25%; left: 12%;"> <span>Linux</span></div>
+                        <div class="stat-card">
+                            <div class="stat-card-inner">
+                                <h3 class="stat-number" data-t="10" data-suffix="K+">0</h3>
+                                <span class="stat-title" data-i18n="stat_users">ACTIVE USERS</span>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-card-inner">
+                                <h3 class="stat-number" data-t="250" data-suffix="K+">0</h3>
+                                <span class="stat-title" data-i18n="stat_alerts">ALERTS DELIVERED</span>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-card-inner">
+                                <h3 class="stat-number" data-t="20" data-suffix="+">0</h3>
+                                <span class="stat-title" data-i18n="stat_tech">CORE TECHNOLOGIES</span>
+                            </div>
+                        </div>
                     </div>
                 </div>
             </div>
+        </section>
+    </div>
 
-            <!-- Stats Highlight Cards -->
-            <div class="stats-marquee-wrapper">
-                <div class="stats-grid">
-                    <!-- Stat Card 1 -->
-                    <div class="stat-card">
-                        <div class="stat-card-inner">
-                            <h3 class="stat-number" data-t="1">0</h3>
-                            <span class="stat-title" data-i18n="stat_exp">YEARS EXPERIENCE</span>
-                        </div>
-                    </div>
-                    <!-- Stat Card 2 -->
-                    <div class="stat-card">
-                        <div class="stat-card-inner">
-                            <h3 class="stat-number" data-t="8">0</h3>
-                            <span class="stat-title" data-i18n="stat_proj">SUCCESSFUL PROJECTS</span>
-                        </div>
-                    </div>
-                    <!-- Stat Card 3 -->
-                    <div class="stat-card">
-                        <div class="stat-card-inner">
-                            <h3 class="stat-number" data-t="10000">0</h3>
-                            <span class="stat-title" data-i18n="stat_users">TOTAL USERS</span>
-                        </div>
-                    </div>
-                    <!-- Stat Card 4 -->
-                    <div class="stat-card">
-                        <div class="stat-card-inner">
-                            <h3 class="stat-number" data-t="15">0</h3>
-                            <span class="stat-title" data-i18n="stat_tech">TECHNOLOGIES USED</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-</div>
-
-    <!-- ──────────── [NEW SECTION] TECH STACK (MAHADEVA-STYLE TOOL GRID) ──────────── -->
+    <!-- ──────────── [SECTION 3] TECH STACK ──────────── -->
     <div class="skills-scroll-wrapper">
         <section id="skills" class="skills-section">
-        <div class="container">
-            <div class="skills-header">
-                <div class="skills-header-left">
-                    <p class="section-label" data-i18n="tools_label">{TECHNICAL STACK}</p>
-                    <h2 class="skills-section-title" data-i18n="skills_title">Tech Ecosystem</h2>
+            <div class="container">
+                <div class="skills-header">
+                    <div class="skills-header-left">
+                        <p class="section-label" data-i18n="tools_label">{TECHNICAL STACK}</p>
+                        <h2 class="skills-section-title" data-i18n="skills_title">Tech Ecosystem</h2>
+                    </div>
+                    <div class="skills-header-right">
+                        <p class="skills-section-subtitle" data-i18n="skills_subtitle">A battle-tested ecosystem of backend frameworks, cloud infrastructure, Linux networking tools, and modern web/mobile stacks powering production systems.</p>
+                    </div>
                 </div>
-                <div class="skills-header-right">
-                    <p class="skills-section-subtitle" data-i18n="skills_subtitle">A rich ecosystem of frameworks, scripting libraries, and cloud platforms crafted to build high-performance products, robust backends, and flawless automation pipelines.</p>
+                <div class="stack-carousel">
+                    <!-- Slide 1: Backend & Data -->
+                    <div class="stack-slide" data-slide="0">
+                        <div class="stack-slide__main card-pastel-purple">
+                            <div class="stack-slide__dots"></div>
+                            <svg class="stack-slide__icon" viewBox="0 0 64 64" fill="none"><path d="M12 16a20 10 0 0 1 40 0v4a20 10 0 0 1-40 0v-4z" stroke="currentColor" stroke-width="2.5"/><path d="M12 20v12a20 10 0 0 0 40 0V20" stroke="currentColor" stroke-width="2.5"/><path d="M12 32v12a20 10 0 0 0 40 0V32" stroke="currentColor" stroke-width="2.5"/></svg>
+                            <span class="stack-slide__title" data-i18n="stack_backend">Backend &amp; Data</span>
+                        </div>
+                        <div class="stack-slide__tools">
+                            <div class="tool-chip" style="--chip-index: 0;">Python</div>
+                            <div class="tool-chip" style="--chip-index: 1;">FastAPI</div>
+                            <div class="tool-chip" style="--chip-index: 2;">Node.js</div>
+                            <div class="tool-chip" style="--chip-index: 3;">PostgreSQL (Neon)</div>
+                            <div class="tool-chip" style="--chip-index: 4;">SQLite + Litestream</div>
+                            <div class="tool-chip" style="--chip-index: 5;">REST &amp; WebSockets</div>
+                        </div>
+                    </div>
+
+                    <!-- Slide 2: DevOps & Cloud -->
+                    <div class="stack-slide" data-slide="1">
+                        <div class="stack-slide__main card-pastel-yellow">
+                            <div class="stack-slide__dots"></div>
+                            <svg class="stack-slide__icon" viewBox="0 0 64 64" fill="none"><rect x="8" y="18" width="48" height="32" rx="4" stroke="currentColor" stroke-width="2.5"/><path d="M22 30l-6 6 6 6M42 30l6 6-6 6M36 26l-8 20" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                            <span class="stack-slide__title" data-i18n="stack_devops">DevOps &amp; Cloud</span>
+                        </div>
+                        <div class="stack-slide__tools">
+                            <div class="tool-chip" style="--chip-index: 0;">AWS (EC2 / S3 / CF)</div>
+                            <div class="tool-chip" style="--chip-index: 1;">Linux &amp; systemd</div>
+                            <div class="tool-chip" style="--chip-index: 2;">Docker &amp; Compose</div>
+                            <div class="tool-chip" style="--chip-index: 3;">Caddy &amp; Nginx</div>
+                            <div class="tool-chip" style="--chip-index: 4;">Prometheus &amp; Grafana</div>
+                            <div class="tool-chip" style="--chip-index: 5;">CI/CD &amp; Loki</div>
+                        </div>
+                    </div>
+
+                    <!-- Slide 3: Web & Mobile -->
+                    <div class="stack-slide" data-slide="2">
+                        <div class="stack-slide__main card-pastel-pink">
+                            <div class="stack-slide__dots"></div>
+                            <svg class="stack-slide__icon" viewBox="0 0 64 64" fill="none"><path d="M8 12h48v36H8z" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/><path d="M16 20h10M16 26h16M16 32h12" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/><circle cx="44" cy="32" r="6" stroke="currentColor" stroke-width="2"/></svg>
+                            <span class="stack-slide__title" data-i18n="stack_frontend">Web &amp; Mobile</span>
+                        </div>
+                        <div class="stack-slide__tools">
+                            <div class="tool-chip" style="--chip-index: 0;">Next.js</div>
+                            <div class="tool-chip" style="--chip-index: 1;">TypeScript</div>
+                            <div class="tool-chip" style="--chip-index: 2;">React</div>
+                            <div class="tool-chip" style="--chip-index: 3;">Expo / React Native</div>
+                            <div class="tool-chip" style="--chip-index: 4;">Flutter / Dart</div>
+                            <div class="tool-chip" style="--chip-index: 5;">HTML5 &amp; CSS3</div>
+                        </div>
+                    </div>
+
+                    <!-- Slide 4: Automation & Systems -->
+                    <div class="stack-slide" data-slide="3">
+                        <div class="stack-slide__main card-pastel-green">
+                            <div class="stack-slide__dots"></div>
+                            <svg class="stack-slide__icon" viewBox="0 0 64 64" fill="none"><circle cx="32" cy="20" r="10" stroke="currentColor" stroke-width="2.5"/><path d="M18 52c0-7.7 6.3-14 14-14s14 6.3 14 14" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/><path d="M42 30l6-6M48 24l-3-3 3-3" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                            <span class="stack-slide__title" data-i18n="stack_automation">Automation &amp; Systems</span>
+                        </div>
+                        <div class="stack-slide__tools">
+                            <div class="tool-chip" style="--chip-index: 0;">Telegram Bots</div>
+                            <div class="tool-chip" style="--chip-index: 1;">Linux eBPF / TC</div>
+                            <div class="tool-chip" style="--chip-index: 2;">AI Agents &amp; Skills</div>
+                            <div class="tool-chip" style="--chip-index: 3;">VS Code API</div>
+                            <div class="tool-chip" style="--chip-index: 4;">Background Workers</div>
+                            <div class="tool-chip" style="--chip-index: 5;">Bash &amp; Cron</div>
+                        </div>
+                    </div>
                 </div>
             </div>
-            <div class="stack-carousel">
-                <!-- Slide 1: Frontend -->
-                <div class="stack-slide" data-slide="0">
-                    <div class="stack-slide__main card-pastel-pink">
-                        <div class="stack-slide__dots"></div>
-                        <svg class="stack-slide__icon" viewBox="0 0 64 64" fill="none"><path d="M8 12h48v36H8z" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/><path d="M16 20h10M16 26h16M16 32h12" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/><circle cx="44" cy="32" r="6" stroke="currentColor" stroke-width="2"/></svg>
-                        <span class="stack-slide__title">Frontend</span>
-                    </div>
-                    <div class="stack-slide__tools">
-                        <div class="tool-chip" style="--chip-index: 0;">JavaScript</div>
-                        <div class="tool-chip" style="--chip-index: 1;">React</div>
-                        <div class="tool-chip" style="--chip-index: 2;">HTML5</div>
-                        <div class="tool-chip" style="--chip-index: 3;">CSS3</div>
-                        <div class="tool-chip" style="--chip-index: 4;">Flutter</div>
-                        <div class="tool-chip" style="--chip-index: 5;">Dart</div>
-                    </div>
-                </div>
+        </section>
+    </div>
 
-                <!-- Slide 2: Backend -->
-                <div class="stack-slide" data-slide="1">
-                    <div class="stack-slide__main card-pastel-purple">
-                        <div class="stack-slide__dots"></div>
-                        <svg class="stack-slide__icon" viewBox="0 0 64 64" fill="none"><path d="M12 16a20 10 0 0 1 40 0v4a20 10 0 0 1-40 0v-4z" stroke="currentColor" stroke-width="2.5"/><path d="M12 20v12a20 10 0 0 0 40 0V20" stroke="currentColor" stroke-width="2.5"/><path d="M12 32v12a20 10 0 0 0 40 0V32" stroke="currentColor" stroke-width="2.5"/></svg>
-                        <span class="stack-slide__title">Backend</span>
-                    </div>
-                    <div class="stack-slide__tools">
-                        <div class="tool-chip" style="--chip-index: 0;">Python</div>
-                        <div class="tool-chip" style="--chip-index: 1;">Node.js</div>
-                        <div class="tool-chip" style="--chip-index: 2;">REST APIs</div>
-                        <div class="tool-chip" style="--chip-index: 3;">PostgreSQL</div>
-                        <div class="tool-chip" style="--chip-index: 4;">MongoDB</div>
-                        <div class="tool-chip" style="--chip-index: 5;">Firebase</div>
-                    </div>
-                </div>
-
-                <!-- Slide 3: DevOps -->
-                <div class="stack-slide" data-slide="2">
-                    <div class="stack-slide__main card-pastel-yellow">
-                        <div class="stack-slide__dots"></div>
-                        <svg class="stack-slide__icon" viewBox="0 0 64 64" fill="none"><rect x="8" y="18" width="48" height="32" rx="4" stroke="currentColor" stroke-width="2.5"/><path d="M22 30l-6 6 6 6M42 30l6 6-6 6M36 26l-8 20" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                        <span class="stack-slide__title">DevOps</span>
-                    </div>
-                    <div class="stack-slide__tools">
-                        <div class="tool-chip" style="--chip-index: 0;">Docker</div>
-                        <div class="tool-chip" style="--chip-index: 1;">Linux</div>
-                        <div class="tool-chip" style="--chip-index: 2;">CI/CD</div>
-                        <div class="tool-chip" style="--chip-index: 3;">AWS</div>
-                        <div class="tool-chip" style="--chip-index: 4;">Nginx</div>
-                        <div class="tool-chip" style="--chip-index: 5;">Git</div>
-                    </div>
-                </div>
-
-                <!-- Slide 4: Automation -->
-                <div class="stack-slide" data-slide="3">
-                    <div class="stack-slide__main card-pastel-green">
-                        <div class="stack-slide__dots"></div>
-                        <svg class="stack-slide__icon" viewBox="0 0 64 64" fill="none"><circle cx="32" cy="20" r="10" stroke="currentColor" stroke-width="2.5"/><path d="M18 52c0-7.7 6.3-14 14-14s14 6.3 14 14" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/><path d="M42 30l6-6M48 24l-3-3 3-3" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                        <span class="stack-slide__title">Automation</span>
-                    </div>
-                    <div class="stack-slide__tools">
-                        <div class="tool-chip" style="--chip-index: 0;">Telegram Bots</div>
-                        <div class="tool-chip" style="--chip-index: 1;">Web Scraping</div>
-                        <div class="tool-chip" style="--chip-index: 2;">AI Agents</div>
-                        <div class="tool-chip" style="--chip-index: 3;">Cron Jobs</div>
-                        <div class="tool-chip" style="--chip-index: 4;">Bash Scripts</div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-</div>
+    <!-- ──────────── [SECTION 4] LATEST WORKS (4 FLAGSHIP SHOWCASE CARDS) ──────────── -->
     <section id="work" class="work-section slide-over-section">
         <div class="container">
             <div class="work-section-header">
                 <div class="work-header-left">
                     <h2 class="work-section-title" data-i18n="work_title">Latest works</h2>
-                    <p class="work-section-subtitle" data-i18n="work_subtitle">See how software engineering, DevOps, and automation transformed performance across platforms.</p>
+                    <p class="work-section-subtitle" data-i18n="work_subtitle">Real-world production platforms, cloud architectures, and automation engines engineered for reliability and speed.</p>
                 </div>
                 <div class="work-header-right">
-                    <a href="javascript:void(0)" onclick="openAllWorks()" class="more-case-studies-btn">
-                        <span data-i18n="work_more_cases">MORE CASE STUDIES</span>
+                    <button type="button" onclick="openAllWorks()" class="more-case-studies-btn">
+                        <span data-i18n="work_more_cases">ALL 7 CASE STUDIES</span>
                         <span class="arrow-icon-box">
                             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
                                 <line x1="7" y1="17" x2="17" y2="7"></line>
                                 <polyline points="7 7 17 7 17 17"></polyline>
                             </svg>
                         </span>
-                    </a>
+                    </button>
                 </div>
             </div>
-            
-            <!-- Premium Stacked Grid Layout -->
+
             <div class="projects-premium-list">
-                
-                <!-- Card 1: ZNU Portal -->
-                <div class="project-card-premium" onclick="openProjectDetails('znu')">
-                    <!-- Left side: Content & Metrics -->
+
+                <!-- Card 1: DAO SCANS -->
+                <article class="project-card-premium" role="button" tabindex="0" data-project-id="dao-scans" aria-label="View DAO SCANS case study">
                     <div class="premium-card-left bg-pastel-blue">
                         <div class="premium-card-header">
                             <span class="project-category-logo">
                                 <svg class="cat-logo-svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 17 10 11 4 5"></polyline><line x1="12" y1="19" x2="20" y2="19"></line></svg>
-                                <span class="project-category-text">DEVOPS</span>
+                                <span class="project-category-text">FULL-STACK &amp; INFRA</span>
                             </span>
                             <span class="project-year-badge">2026</span>
                         </div>
                         <div class="premium-card-body">
-                            <h3 class="premium-project-title" data-i18n="work_proj1_title">Academic Portal Built for University Ecosystems</h3>
-                            <p class="premium-project-desc" data-i18n="work_proj1_desc">A secure, containerized academic portal serving 3 main hubs (Admin, Lecturer, and Student portals) alongside timetables and course tracking.</p>
+                            <h3 class="premium-project-title" data-i18n="work_dao_title">DAO SCANS — Manga Platform &amp; Android App</h3>
+                            <p class="premium-project-desc" data-i18n="work_dao_desc">Production Arabic manga platform (Next.js + Expo Android app) running on a self-hosted VPS with SQLite WAL, Litestream S3 replication, AWS CloudFront signed media, and Caddy.</p>
                         </div>
                         <div class="premium-project-metrics">
                             <div class="premium-metric-item">
-                                <span class="metric-label" data-i18n="work_proj1_m1_lbl">Active Students</span>
-                                <span class="metric-value" data-i18n="work_proj1_m1_val">1,000+</span>
+                                <span class="metric-label" data-i18n="work_dao_m1_lbl">Platforms</span>
+                                <span class="metric-value" data-i18n="work_dao_m1_val">Web + Android</span>
                             </div>
                             <div class="premium-metric-item">
-                                <span class="metric-label" data-i18n="work_proj1_m2_lbl">System Uptime</span>
-                                <span class="metric-value" data-i18n="work_proj1_m2_val">99.9%</span>
+                                <span class="metric-label" data-i18n="work_dao_m2_lbl">DB Replication</span>
+                                <span class="metric-value" data-i18n="work_dao_m2_val">10s S3 Sync</span>
                             </div>
                             <div class="premium-metric-item">
-                                <span class="metric-label" data-i18n="work_proj1_m3_lbl">Response Time</span>
-                                <span class="metric-value" data-i18n="work_proj1_m3_val">&lt; 120ms</span>
+                                <span class="metric-label" data-i18n="work_dao_m3_lbl">Media Delivery</span>
+                                <span class="metric-value" data-i18n="work_dao_m3_val">CloudFront</span>
                             </div>
                             <div class="premium-metric-item">
-                                <span class="metric-label" data-i18n="work_proj1_m4_lbl">System Portals</span>
-                                <span class="metric-value" data-i18n="work_proj1_m4_val">3 Hubs</span>
+                                <span class="metric-label" data-i18n="work_dao_m4_lbl">Services</span>
+                                <span class="metric-value" data-i18n="work_dao_m4_val">5 systemd</span>
                             </div>
                         </div>
                     </div>
-                    <!-- Right side: Visual Showcase mockup -->
                     <div class="premium-card-right bg-mockup-blue">
                         <div class="premium-mockup-wrapper">
                             <div class="web-mockup">
                                 <div class="mockup-bar"><span></span><span></span><span></span></div>
-                                <img src="image.png" alt="ZNU Portal" class="mockup-img">
+                                <img src="assets/dao-scans-web.webp" alt="DAO SCANS Web Platform" class="mockup-img" loading="lazy" width="600" height="400">
                             </div>
                             <div class="mobile-mockup">
-                                <img src="image copy.png" alt="ZNU Mobile App" class="mobile-mockup-img">
+                                <img src="assets/dao-scans-mobile.webp" alt="DAO SCANS Android Reader App" class="mobile-mockup-img" loading="lazy" width="220" height="440">
                             </div>
                         </div>
                     </div>
-                </div>
+                </article>
 
                 <!-- Card 2: Tazkarti Monitor -->
-                <div class="project-card-premium" onclick="openProjectDetails('tazkarti')">
-                    <!-- Left side: Content & Metrics -->
+                <article class="project-card-premium" role="button" tabindex="0" data-project-id="tazkarti" aria-label="View Tazkarti Monitor case study">
                     <div class="premium-card-left bg-pastel-green">
                         <div class="premium-card-header">
                             <span class="project-category-logo">
                                 <svg class="cat-logo-svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
-                                <span class="project-category-text">TAZKARTI MONITOR</span>
+                                <span class="project-category-text">REAL-TIME AUTOMATION</span>
                             </span>
                             <span class="project-year-badge">2026</span>
                         </div>
                         <div class="premium-card-body">
-                            <h3 class="premium-project-title" data-i18n="work_proj2_title">Automated Ticket Monitor & Real-Time Alert Engine</h3>
-                            <p class="premium-project-desc" data-i18n="work_proj2_desc">A high-performance monitoring bot tracking seat categories and ticket availability with instant Telegram alerts.</p>
+                            <h3 class="premium-project-title" data-i18n="work_proj2_title">Tazkarti Monitor — 1s Ticket Alert Engine</h3>
+                            <p class="premium-project-desc" data-i18n="work_proj2_desc">Event-driven match monitor on AWS EC2 with 1-second scan cadence, zero idle Neon PostgreSQL queries, owner delay/queue controls, and instant dual-channel Telegram delivery.</p>
                         </div>
                         <div class="premium-project-metrics">
                             <div class="premium-metric-item">
@@ -370,20 +409,19 @@
                                 <span class="metric-value" data-i18n="work_proj2_m1_val">7,000+</span>
                             </div>
                             <div class="premium-metric-item">
-                                <span class="metric-label" data-i18n="work_proj2_m2_lbl">Checking Interval</span>
-                                <span class="metric-value" data-i18n="work_proj2_m2_val">5.0s</span>
+                                <span class="metric-label" data-i18n="work_proj2_m2_lbl">Scan Cadence</span>
+                                <span class="metric-value" data-i18n="work_proj2_m2_val">1.0s</span>
                             </div>
                             <div class="premium-metric-item">
-                                <span class="metric-label" data-i18n="work_proj2_m3_lbl">Notifications Sent</span>
+                                <span class="metric-label" data-i18n="work_proj2_m3_lbl">Alerts Delivered</span>
                                 <span class="metric-value" data-i18n="work_proj2_m3_val">250K+</span>
                             </div>
                             <div class="premium-metric-item">
-                                <span class="metric-label" data-i18n="work_proj2_m4_lbl">Success Rate</span>
-                                <span class="metric-value" data-i18n="work_proj2_m4_val">100%</span>
+                                <span class="metric-label" data-i18n="work_proj2_m4_lbl">Idle DB Queries</span>
+                                <span class="metric-value" data-i18n="work_proj2_m4_val">0 / hr</span>
                             </div>
                         </div>
                     </div>
-                    <!-- Right side: Visual Showcase mockup -->
                     <div class="premium-card-right bg-mockup-green">
                         <div class="premium-mockup-wrapper">
                             <div class="telegram-bot-mockup">
@@ -391,111 +429,176 @@
                                     <div class="tg-avatar">T</div>
                                     <div class="tg-info">
                                         <span class="tg-name">Tazkarti Monitor</span>
-                                        <span class="tg-status">bot · 7,000+ fans</span>
+                                        <span class="tg-status">AWS EC2 · 1.0s cadence</span>
                                     </div>
                                 </div>
-                                <div class="tg-msg" data-i18n="work_proj2_msg1">Scanning tickets...</div>
-                                <div class="tg-msg tg-alert" data-i18n="work_proj2_msg2">Alert! Tickets available now</div>
+                                <div class="tg-msg" data-i18n="work_proj2_msg1">Scanning matches every 1.0s (0 idle DB)...</div>
+                                <div class="tg-msg tg-alert" data-i18n="work_proj2_msg2">Alert! Booking open — Sent to VIP &amp; queued for Public</div>
                             </div>
                         </div>
                     </div>
-                </div>
+                </article>
 
-                <!-- Card 3: Agent Assistant -->
-                <div class="project-card-premium" onclick="openProjectDetails('agent-assistant')">
-                    <!-- Left side: Content & Metrics -->
+                <!-- Card 3: IntelliQoS -->
+                <article class="project-card-premium" role="button" tabindex="0" data-project-id="intelliqos" aria-label="View IntelliQoS case study">
                     <div class="premium-card-left bg-pastel-purple">
                         <div class="premium-card-header">
                             <span class="project-category-logo">
                                 <svg class="cat-logo-svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>
-                                <span class="project-category-text">AGENT ASSISTANT</span>
+                                <span class="project-category-text">NETWORKING &amp; eBPF</span>
                             </span>
                             <span class="project-year-badge">2026</span>
                         </div>
                         <div class="premium-card-body">
-                            <h3 class="premium-project-title" data-i18n="work_proj3_title">AI Expert Persona & Multi-Account Extension for VS Code</h3>
-                            <p class="premium-project-desc" data-i18n="work_proj3_desc">A productivity extension managing Antigravity accounts, real-time balances, and persistent prompt personas.</p>
+                            <h3 class="premium-project-title" data-i18n="work_qos_title">IntelliQoS — AI Smart Router &amp; QoS Gateway</h3>
+                            <p class="premium-project-desc" data-i18n="work_qos_desc">Privacy-first network gateway using Linux eBPF/TC and Zero-DPI PPS traffic analysis to detect gaming &amp; real-time flows, paired with FastAPI, Flutter, Prometheus, Grafana, and Loki.</p>
                         </div>
                         <div class="premium-project-metrics">
                             <div class="premium-metric-item">
-                                <span class="metric-label" data-i18n="work_proj3_m1_lbl">Active Developers</span>
-                                <span class="metric-value" data-i18n="work_proj3_m1_val">1,000+</span>
+                                <span class="metric-label" data-i18n="work_qos_m1_lbl">Kernel Layer</span>
+                                <span class="metric-value" data-i18n="work_qos_m1_val">eBPF / TC</span>
                             </div>
                             <div class="premium-metric-item">
-                                <span class="metric-label" data-i18n="work_proj3_m2_lbl">Prompt Personas</span>
-                                <span class="metric-value" data-i18n="work_proj3_m2_val">1,440 Skills</span>
+                                <span class="metric-label" data-i18n="work_qos_m2_lbl">Privacy Model</span>
+                                <span class="metric-value" data-i18n="work_qos_m2_val">Zero-DPI</span>
                             </div>
                             <div class="premium-metric-item">
-                                <span class="metric-label" data-i18n="work_proj3_m3_lbl">Time Saved / Day</span>
-                                <span class="metric-value" data-i18n="work_proj3_m3_val">45 mins</span>
+                                <span class="metric-label" data-i18n="work_qos_m3_lbl">Observability</span>
+                                <span class="metric-value" data-i18n="work_qos_m3_val">Grafana</span>
                             </div>
                             <div class="premium-metric-item">
-                                <span class="metric-label" data-i18n="work_proj3_m4_lbl">Re-injection Speed</span>
-                                <span class="metric-value" data-i18n="work_proj3_m4_val">&lt; 50ms</span>
+                                <span class="metric-label" data-i18n="work_qos_m4_lbl">IPC Daemon</span>
+                                <span class="metric-value" data-i18n="work_qos_m4_val">Unix Sock</span>
                             </div>
                         </div>
                     </div>
-                    <!-- Right side: Visual Showcase mockup -->
                     <div class="premium-card-right bg-mockup-purple">
                         <div class="premium-mockup-wrapper">
-                            <div class="agent-extension-mockup">
-                                <img src="image copy 2.png" alt="Agent Assistant Extension" class="extension-img">
+                            <div class="system-terminal-mockup">
+                                <div class="term-header">
+                                    <span class="term-dot dot-red"></span>
+                                    <span class="term-dot dot-yellow"></span>
+                                    <span class="term-dot dot-green"></span>
+                                    <span class="term-title">intelliqos-daemon · eBPF/TC</span>
+                                </div>
+                                <div class="term-body">
+                                    <div class="term-line"><span class="term-key">FLOW</span> UDP · 64 PPS · <span class="term-ok">GAMING LANE (P0)</span></div>
+                                    <div class="term-line"><span class="term-key">FLOW</span> TCP · Bulk · <span class="term-muted">THROTTLED (P3)</span></div>
+                                    <div class="term-bars">
+                                        <div class="term-bar-row"><span>Gaming</span><div class="term-bar"><div style="width:92%;background:var(--pastel-green)"></div></div><span>12ms</span></div>
+                                        <div class="term-bar-row"><span>Stream</span><div class="term-bar"><div style="width:68%;background:var(--pastel-blue)"></div></div><span>24ms</span></div>
+                                        <div class="term-bar-row"><span>Bulk</span><div class="term-bar"><div style="width:30%;background:var(--pastel-purple)"></div></div><span>Cap</span></div>
+                                    </div>
+                                    <div class="term-badges"><span>Zero-DPI</span><span>Prometheus</span><span>Loki</span></div>
+                                </div>
                             </div>
                         </div>
                     </div>
-                </div>
+                </article>
 
+                <!-- Card 4: Broost POS -->
+                <article class="project-card-premium" role="button" tabindex="0" data-project-id="broost" aria-label="View Broost POS case study">
+                    <div class="premium-card-left bg-pastel-pink">
+                        <div class="premium-card-header">
+                            <span class="project-category-logo">
+                                <svg class="cat-logo-svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
+                                <span class="project-category-text">HYBRID POS &amp; WEB</span>
+                            </span>
+                            <span class="project-year-badge">2026</span>
+                        </div>
+                        <div class="premium-card-body">
+                            <h3 class="premium-project-title" data-i18n="work_broost_title">Broost POS — Restaurant Cashier &amp; Cloud Store</h3>
+                            <p class="premium-project-desc" data-i18n="work_broost_desc">Offline-first Python/SQLite desktop POS with 80mm thermal receipt printing, synced in real time with a FastAPI/Neon cloud API and Vercel online ordering storefront.</p>
+                        </div>
+                        <div class="premium-project-metrics">
+                            <div class="premium-metric-item">
+                                <span class="metric-label" data-i18n="work_broost_m1_lbl">Receipt Engine</span>
+                                <span class="metric-value" data-i18n="work_broost_m1_val">80mm Thermal</span>
+                            </div>
+                            <div class="premium-metric-item">
+                                <span class="metric-label" data-i18n="work_broost_m2_lbl">Architecture</span>
+                                <span class="metric-value" data-i18n="work_broost_m2_val">Offline-First</span>
+                            </div>
+                            <div class="premium-metric-item">
+                                <span class="metric-label" data-i18n="work_broost_m3_lbl">Cloud Sync</span>
+                                <span class="metric-value" data-i18n="work_broost_m3_val">FastAPI</span>
+                            </div>
+                            <div class="premium-metric-item">
+                                <span class="metric-label" data-i18n="work_broost_m4_lbl">Database</span>
+                                <span class="metric-value" data-i18n="work_broost_m4_val">SQLite+Neon</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="premium-card-right bg-mockup-pink">
+                        <div class="premium-mockup-wrapper">
+                            <div class="downloader-mockup">
+                                <div class="dl-panel">
+                                    <div class="dl-title-bar">
+                                        <span>Broost POS · Order #1042</span>
+                                        <span class="dl-percentage">SYNCED</span>
+                                    </div>
+                                    <div class="pos-rows">
+                                        <div class="pos-row"><span>2x Crispy Broost Meal</span><span>340 EGP</span></div>
+                                        <div class="pos-row"><span>1x Family Box + Fries</span><span>480 EGP</span></div>
+                                        <div class="pos-row pos-total"><span>Status: PREPARING</span><span>820 EGP</span></div>
+                                    </div>
+                                    <div class="dl-progress-bar"><div class="dl-progress-fill" style="width: 100%;"></div></div>
+                                    <div class="dl-badges">
+                                        <span>Rongta 80mm</span>
+                                        <span>Railway API</span>
+                                        <span>Vercel Web</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </article>
 
             </div>
 
             <div class="work-action-footer">
-                <a href="javascript:void(0)" onclick="openAllWorks()" class="pixel-btn btn-outline">
-                    <span data-i18n="work_see_all">SEE ALL WORKS</span>
+                <button type="button" onclick="openAllWorks()" class="pixel-btn btn-outline">
+                    <span data-i18n="work_see_all">SEE ALL 7 PROJECTS</span>
                     <span class="btn-arrow">↗</span>
-                </a>
+                </button>
             </div>
         </div>
     </section>
 
-    <!-- ──────────── [SECTION 4] SERVICES (ACCORDION & 3D STAGE) ──────────── -->
+    <!-- ──────────── [SECTION 5] SERVICES (ACCORDION & 3D STAGE) ──────────── -->
     <section id="services" class="services-section slide-over-section">
         <div class="container services-container">
             <div class="services-split-layout">
-                <!-- Left Sticky Stage Column -->
                 <div class="services-stage-col">
                     <p class="section-label" data-i18n="services_label">{SERVICES}</p>
                     <h2 class="services-main-title" data-i18n="services_title_main">SERVICE EXPERTISE</h2>
                     <p class="services-main-desc" data-i18n="services_desc_main">
-                        Combining deep technical experience with modern automation practices to deliver fast, scalable, and secure software solutions. My services cover full-stack development, cloud infrastructure, and smart task automation.
+                        Combining deep backend and Linux infrastructure experience with modern full-stack practices to deliver fast, observable, and scalable systems.
                     </p>
 
-                    <!-- Morphing CSS 3D Holographic Stage -->
-                    <div class="stage-3d-viewport">
+                    <div class="stage-3d-viewport" aria-hidden="true">
                         <div class="stage-light-glow"></div>
                         <div class="hologram-stage-floor"></div>
 
-                        <!-- Hologram 1: Web Cube (Active by default) -->
                         <div class="stage-hologram active" id="holo-software">
                             <div class="hologram-cube">
                                 <div class="cube-side face-front">&lt;code&gt;</div>
-                                <div class="cube-side face-back">Flutter</div>
+                                <div class="cube-side face-back">Next.js</div>
                                 <div class="cube-side face-left">API</div>
-                                <div class="cube-side face-right">Web</div>
-                                <div class="cube-side face-top">App</div>
+                                <div class="cube-side face-right">Mobile</div>
+                                <div class="cube-side face-top">SQL</div>
                                 <div class="cube-side face-bottom">UX</div>
                             </div>
                         </div>
 
-                        <!-- Hologram 2: DevOps Infinity Loop -->
                         <div class="stage-hologram" id="holo-devops">
                             <div class="hologram-infinity">
                                 <div class="inf-orbit orbit-1"></div>
                                 <div class="inf-orbit orbit-2"></div>
-                                <span class="inf-label">CI/CD</span>
+                                <span class="inf-label">AWS/VPS</span>
                             </div>
                         </div>
 
-                        <!-- Hologram 3: Automation Gears -->
                         <div class="stage-hologram" id="holo-automation">
                             <div class="hologram-automation">
                                 <div class="hologram-gear gear-large">⚡</div>
@@ -513,40 +616,36 @@
                     </div>
                 </div>
 
-                <!-- Right Accordion Column -->
                 <div class="services-accordion-col">
-                    <!-- Service Row 1 -->
                     <div class="srv-row active" data-service="software" onclick="openWorksWithFilter('Web')">
                         <div class="srv-row-header">
-                            <h3 class="srv-row-title" data-i18n="service1_title">Software Development</h3>
+                            <h3 class="srv-row-title" data-i18n="service1_title">Full-Stack &amp; Mobile</h3>
                             <span class="srv-row-icon"></span>
                         </div>
                         <div class="srv-row-content">
-                            <p class="srv-row-text" data-i18n="service1_desc">Building fast, responsive websites and cross-platform mobile apps using Flutter and modern tech.</p>
+                            <p class="srv-row-text" data-i18n="service1_desc">Building fast, resilient web platforms (Next.js, FastAPI, Node.js) and cross-platform mobile apps (React Native / Expo, Flutter).</p>
                             <span class="srv-row-cta" data-i18n="services_discover">DISCOVER</span>
                         </div>
                     </div>
 
-                    <!-- Service Row 2 -->
                     <div class="srv-row" data-service="devops" onclick="openWorksWithFilter('DevOps')">
                         <div class="srv-row-header">
-                            <h3 class="srv-row-title" data-i18n="service2_title">DevOps & Cloud</h3>
+                            <h3 class="srv-row-title" data-i18n="service2_title">DevOps, Cloud &amp; Linux</h3>
                             <span class="srv-row-icon"></span>
                         </div>
                         <div class="srv-row-content">
-                            <p class="srv-row-text" data-i18n="service2_desc">Managing cloud infrastructure, setting up CI/CD, performance monitoring, and server scaling.</p>
+                            <p class="srv-row-text" data-i18n="service2_desc">Architecting AWS &amp; self-hosted VPS stacks with Docker, Caddy, systemd, Litestream backups, CloudFront CDN, and Prometheus/Grafana observability.</p>
                             <span class="srv-row-cta" data-i18n="services_discover">DISCOVER</span>
                         </div>
                     </div>
 
-                    <!-- Service Row 3 -->
                     <div class="srv-row" data-service="automation" onclick="openWorksWithFilter('Automation')">
                         <div class="srv-row-header">
-                            <h3 class="srv-row-title" data-i18n="service3_title">Automation & Bots</h3>
+                            <h3 class="srv-row-title" data-i18n="service3_title">Real-Time Automation &amp; Bots</h3>
                             <span class="srv-row-icon"></span>
                         </div>
                         <div class="srv-row-content">
-                            <p class="srv-row-text" data-i18n="service3_desc">Creating smart Telegram/WhatsApp automation bots, scrapers, and custom script tools.</p>
+                            <p class="srv-row-text" data-i18n="service3_desc">Engineering high-frequency monitoring bots, Telegram alert pipelines, VS Code developer extensions, and custom background workers.</p>
                             <span class="srv-row-cta" data-i18n="services_discover">DISCOVER</span>
                         </div>
                     </div>
@@ -566,86 +665,87 @@
                 </div>
             </div>
             <div class="container contact-container">
-            <div class="collab-wrapper">
-                <p class="collab-sub-text" data-i18n="collab_sub_label">Let's Get Started</p>
-                <h2 class="collab-title-text" data-i18n="collab_title_main">LET'S COLLABORATE</h2>
-            </div>
+                <div class="collab-wrapper">
+                    <p class="collab-sub-text" data-i18n="collab_sub_label">Let's Get Started</p>
+                    <h2 class="collab-title-text" data-i18n="collab_title_main">LET'S COLLABORATE</h2>
+                </div>
 
-            <div class="footer-grid">
-                <!-- Brand Columns -->
-                <div class="footer-column brand-column">
-                    <a href="#home" class="logo footer-logo" data-i18n="logo">men3em</a>
-                    <p class="footer-brand-description" data-i18n="footer_brand_desc">
-                        I build, develop, and manage integrated systems and software with a focus on efficiency, automation, and scalability.
-                    </p>
-                    
-                    <div class="footer-subscribe-box">
-                        <input type="email" placeholder="men3emofficial@gmail.com" readonly value="men3emofficial@gmail.com" class="sub-input-box">
-                        <a href="mailto:men3emofficial@gmail.com" class="sub-action-btn" data-i18n="footer_sub_btn">Email Me</a>
+                <div class="footer-grid">
+                    <div class="footer-column brand-column">
+                        <a href="#home" class="logo footer-logo" data-i18n="logo">men3em</a>
+                        <p class="footer-brand-description" data-i18n="footer_brand_desc">
+                            I design, build, and operate production backend systems, cloud infrastructure, and real-time automation with a focus on reliability and speed.
+                        </p>
+
+                        <div class="footer-subscribe-box">
+                            <input type="email" id="contact-email-input" readonly value="men3emofficial@gmail.com" class="sub-input-box" aria-label="Email Address">
+                            <button type="button" id="copy-email-btn" class="sub-copy-btn" data-i18n="footer_copy_btn">Copy</button>
+                            <a href="mailto:men3emofficial@gmail.com" class="sub-action-btn" data-i18n="footer_sub_btn">Email</a>
+                        </div>
+                    </div>
+
+                    <div class="footer-column links-column">
+                        <h4 class="footer-col-header" data-i18n="footer_col_pages">Pages</h4>
+                        <ul class="footer-link-items">
+                            <li><a href="#home" data-i18n="nav_home">HOME</a></li>
+                            <li><a href="#about" data-i18n="nav_about">ABOUT</a></li>
+                            <li><a href="#work" data-i18n="nav_work">WORK</a></li>
+                            <li><a href="#services" data-i18n="nav_services">SERVICES</a></li>
+                            <li><a href="#contact" data-i18n="nav_contact">CONTACT</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-column links-column">
+                        <h4 class="footer-col-header" data-i18n="footer_col_projects">Projects</h4>
+                        <ul class="footer-link-items">
+                            <li><a href="https://daoscans.com" target="_blank" rel="noopener noreferrer">DAO SCANS</a></li>
+                            <li><a href="https://t.me/tazkaarti" target="_blank" rel="noopener noreferrer">Tazkarti Monitor</a></li>
+                            <li><a href="https://broost-three.vercel.app" target="_blank" rel="noopener noreferrer">Broost POS</a></li>
+                            <li><a href="https://open-vsx.org/extension/Men3emkhaled/agent-assistant" target="_blank" rel="noopener noreferrer">Agent Assistant</a></li>
+                            <li><a href="#/project/intelliqos">IntelliQoS Case Study</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-column socials-column">
+                        <h4 class="footer-col-header" data-i18n="footer_col_socials">Socials</h4>
+                        <ul class="footer-link-items">
+                            <li>
+                                <a href="https://github.com/men3emkhaled" target="_blank" rel="noopener noreferrer" class="social-icon-link">
+                                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                                    GitHub <span class="arrow-diagonal">↗</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="https://www.linkedin.com/in/abdelmoneim-khaled-5547b4391/" target="_blank" rel="noopener noreferrer" class="social-icon-link">
+                                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                                    LinkedIn <span class="arrow-diagonal">↗</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="https://t.me/men3emk" target="_blank" rel="noopener noreferrer" class="social-icon-link">
+                                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+                                    Telegram <span class="arrow-diagonal">↗</span>
+                                </a>
+                            </li>
+                        </ul>
                     </div>
                 </div>
 
-                <!-- Navigation Columns -->
-                <div class="footer-column links-column">
-                    <h4 class="footer-col-header" data-i18n="footer_col_pages">Pages</h4>
-                    <ul class="footer-link-items">
-                        <li><a href="#home" data-i18n="nav_home">HOME</a></li>
-                        <li><a href="#about" data-i18n="nav_about">ABOUT</a></li>
-                        <li><a href="#work" data-i18n="nav_work">WORK</a></li>
-                        <li><a href="#services" data-i18n="nav_services">SERVICES</a></li>
-                        <li><a href="#contact" data-i18n="nav_contact">CONTACT</a></li>
-                    </ul>
-                </div>
-
-                <!-- Projects Link Columns -->
-                <div class="footer-column links-column">
-                    <h4 class="footer-col-header" data-i18n="footer_col_projects">Projects</h4>
-                    <ul class="footer-link-items">
-                        <li><a href="https://www.znu-cs.online/student/login" target="_blank">ZNU Student Login</a></li>
-                        <li><a href="https://t.me/tazkaarti" target="_blank">Tazkarti Monitor</a></li>
-                        <li><a href="https://open-vsx.org/extension/Men3emkhaled/agent-assistant" target="_blank">Agent Assistant</a></li>
-                        <li><a href="https://github.com/men3emkhaled/IntelliQos" target="_blank">IntelliQos</a></li>
-                    </ul>
-                </div>
-
-                <!-- Social Connection Columns -->
-                <div class="footer-column socials-column">
-                    <h4 class="footer-col-header" data-i18n="footer_col_socials">Socials</h4>
-                    <ul class="footer-link-items">
-                        <li>
-                            <a href="https://github.com/men3emkhaled" target="_blank" class="social-icon-link">
-                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
-                                GitHub <span class="arrow-diagonal">↗</span>
-                            </a>
-                        </li>
-                        <li>
-                            <a href="https://www.linkedin.com/in/abdelmoneim-khaled-5547b4391/" target="_blank" class="social-icon-link">
-                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
-                                LinkedIn <span class="arrow-diagonal">↗</span>
-                            </a>
-                        </li>
-                        <li>
-                            <a href="https://t.me/men3emk" target="_blank" class="social-icon-link">
-                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
-                                Telegram <span class="arrow-diagonal">↗</span>
-                            </a>
-                        </li>
-                    </ul>
+                <div class="footer-bottom-bar">
+                    <p data-i18n="footer_copy">© Copyright 2026 | Abdelmoneim Khaled (Men3em) | All rights reserved</p>
                 </div>
             </div>
-
-            <div class="footer-bottom-bar">
-                <p data-i18n="footer_copy">© Copyright 2026 | Design By Men3em | All rights reserved</p>
-            </div>
-        </div>
-    </section>
-</div>
+        </section>
+    </div>
 
 </main>
 
-<!-- React Mount Point for Interactive Dynamic Showcase Drawer -->
-<div id="project-hub-root"></div>
+<!-- Vanilla JS Mount Point for Interactive Showcase Drawer & Archive Modal -->
+<div id="project-hub-root" aria-live="polite"></div>
 
-<script src="script.js"></script>
+<!-- Toast Notification -->
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<script src="script.js" defer></script>
 </body>
 </html>

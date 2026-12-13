@@ -107,100 +107,100 @@ const translations = {
         logo: "منعم",
         nav_home: "الرئيسية",
         nav_about: "عنّي",
-        nav_work: "المشاريع",
-        nav_services: "الخدمات",
-        nav_contact: "التواصل",
-        hero_availability: "متاح للعمل",
+        nav_work: "شغلي",
+        nav_services: "خدماتي",
+        nav_contact: "تواصل معايا",
+        hero_availability: "متاح لشغل جديد أو مشاريع",
         given_name: "عبدالمنعم",
         family_name: "خالد",
-        hero_role: "مهندس بنية سحابية و DevOps",
-        hero_desc: "أنشر الخدمات على AWS وخوادم Linux خاصة، وأراقبها عبر Grafana وأحفظ نسخًا احتياطية من قواعد البيانات على S3.",
-        hero_cta_work: "استعرض المشاريع",
-        hero_cta: "تواصل معي",
-        hero_cta_cv: "تحميل السيرة الذاتية",
-        figure_caption: "البنية التحتية لمنصة DAO SCANS",
-        about_text: "أنا منعم، مهندس برمجيات من مصر. أكتب خدمات بلغة Python وأدير الخوادم التي تعمل عليها. في تذكرتي، كان التحدي فحص التذاكر كل ثانية مع السماح لقاعدة البيانات بالدخول في وضع السكون. وفي DAO SCANS، احتجت إلى طريقة لاستعادة قاعدة البيانات المحلية لو تعطّل الخادم.",
-        tools_label: "الأدوات التي أستخدمها",
+        hero_role: "مهندس Cloud و DevOps",
+        hero_desc: "بشتغل على AWS وسيرفرات Linux، بظبّط المراقبة بـ Grafana، وبعمل باك أب أوتوماتيك لقواعد البيانات على S3.",
+        hero_cta_work: "شوف المشاريع",
+        hero_cta: "كلّمني",
+        hero_cta_cv: "حمّل الـ CV",
+        figure_caption: "معمارية سيرفر DAO SCANS",
+        about_text: "أنا منعم، مهندس برمجيات من مصر. ببني خدمات بـ Python وبشيل همّ السيرفرات اللي شغالة عليها. في تذكرتي مثلاً، كان التحدي إني أفحص التذاكر كل ثانية ومن غير ما الداتابيز تفضل صاحية على الفاضي. وفي DAO SCANS، ظبّطت باك أب لحظي عشان لو السيرفر وقع نرجّع الداتا في ثواني.",
+        tools_label: "الأدوات اللي بشتغل بيها",
         stack_cloud: "البنية التحتية",
         stack_deploy: "النشر والتشغيل",
         stack_observe: "المراقبة",
-        stack_backend: "الخدمات والبيانات",
+        stack_backend: "الباك إند والداتا",
         stack_frontend: "الويب والموبايل",
         work_title: "مشاريع مختارة",
         work_more_cases: "كل المشاريع (7)",
-        work_dao_cat: "التخزين وتوزيع المحتوى",
+        work_dao_cat: "تخزين وتوزيع محتوى",
         work_dao_title: "DAO SCANS",
-        work_dao_desc: "تعمل منصة المانجا على خادم Linux. أستخدم Litestream لنسخ تغييرات SQLite إلى S3 كل 10 ثوانٍ، وأوزّع صور الفصول على الويب وتطبيق أندرويد عبر روابط CloudFront موقّعة.",
-        work_dao_m1_lbl: "الخادم",
+        work_dao_desc: "منصة مانجا شغالة على سيرفر Linux VPS. ربطت SQLite بـ Litestream عشان ينسخ أي تعديل على S3 كل 10 ثواني، وصور الفصول بتتوصل للويب وأندرويد عن طريق CloudFront بروابط مؤمّنة.",
+        work_dao_m1_lbl: "السيرفر",
         work_dao_m1_val: "Linux VPS",
-        work_dao_m2_lbl: "النسخ إلى S3",
-        work_dao_m2_val: "كل 10 ثوانٍ",
-        work_dao_m3_lbl: "توزيع الوسائط",
+        work_dao_m2_lbl: "الباك أب لـ S3",
+        work_dao_m2_val: "كل 10 ثواني",
+        work_dao_m3_lbl: "توزيع الصور",
         work_dao_m3_val: "CloudFront",
         work_dao_m4_lbl: "إدارة الخدمات",
         work_dao_m4_val: "systemd",
-        read_project: "تفاصيل البنية التقنية",
-        work_proj2_cat: "الأتمتة على AWS",
+        read_project: "شوف المعمارية",
+        work_proj2_cat: "أتمتة على AWS",
         work_proj2_title: "مراقب تذكرتي",
-        work_proj2_desc: "تفحص خدمة Python على EC2 توافر التذاكر كل ثانية. فصلت الفحص عن طابور التنبيهات حتى تتمكن Neon من إيقاف موارد الحوسبة مؤقتًا عند غياب التغييرات.",
-        work_proj2_m1_lbl: "مشجّع وصلته التنبيهات",
+        work_proj2_desc: "بوت Python على AWS EC2 بيفحص فتح التذاكر كل ثانية. فصلت الفحص عن طابور الإشعارات عشان داتابيز Neon تنام براحتها طول ما مفيش ماتشات جديدة.",
+        work_proj2_m1_lbl: "مشجّع بيوصله تنبيه",
         work_proj2_m1_val: "7,000+",
-        work_proj2_m2_lbl: "الفترة بين الفحوصات",
-        work_proj2_m2_val: "ثانية واحدة",
-        work_proj2_m3_lbl: "التنبيهات المرسلة",
+        work_proj2_m2_lbl: "سرعة الفحص",
+        work_proj2_m2_val: "كل ثانية",
+        work_proj2_m3_lbl: "إشعار اتبعت",
         work_proj2_m3_val: "+250 ألف",
         work_proj2_m4_lbl: "استعلامات وقت الخمول",
         work_proj2_m4_val: "0 / ساعة",
-        monitor_scan: "خدمة Python عبر systemd",
-        instant_alert: "تنبيهات فورية",
-        queued_alert: "طابور التنبيهات المؤجّلة",
-        work_qos_cat: "شبكات Linux والمراقبة",
+        monitor_scan: "خدمة Python على systemd",
+        instant_alert: "تنبيه فوري للخاص",
+        queued_alert: "طابور مؤجّل للعام",
+        work_qos_cat: "شبكات Linux ومراقبة",
         work_qos_title: "IntelliQoS",
-        work_qos_desc: "فصلت التحكم في حركة الشبكة بين خدمة على Linux وأخرى داخل Docker. تحدّد الأولى الأولويات حسب حجم الحزم ومعدّلها، وتقرأ الثانية البيانات عبر مقبس Unix.",
-        work_qos_m1_lbl: "طبقة النواة",
+        work_qos_desc: "قسّمت الشغل بين خدمة على Linux وواجهة جوا Docker. الخدمة بتدي أولوية للألعاب والمكالمات من حجم ومعدل الحزم من غير ما تفتح محتوى التصفح، والـ API بتقرا الإحصائيات عن طريق Unix socket.",
+        work_qos_m1_lbl: "طبقة الكيرنل",
         work_qos_m1_val: "eBPF / TC",
-        work_qos_m2_lbl: "تحليل الحزم",
-        work_qos_m2_val: "الحجم والمعدّل",
+        work_qos_m2_lbl: "تحليل الترافيك",
+        work_qos_m2_val: "حجم ومعدّل",
         work_qos_m3_lbl: "المراقبة",
         work_qos_m3_val: "Grafana",
-        work_qos_m4_lbl: "تخزين السجلات",
+        work_qos_m4_lbl: "تخزين اللوجز",
         work_qos_m4_val: "Loki",
-        linux_packets: "تصنيف الحزم",
-        unix_socket: "مقبس Unix للقراءة فقط",
-        qos_observe: "المقاييس ولوحات المراقبة",
-        work_broost_cat: "المزامنة والاستضافة السحابية",
+        linux_packets: "تصنيف الحزم لايف",
+        unix_socket: "Unix socket للقراءة بس",
+        qos_observe: "مقاييس ولوحات متابعة",
+        work_broost_cat: "مزامنة أوفلاين وسحابة",
         work_broost_title: "Broost POS",
-        work_broost_desc: "يستمر المطعم في تسجيل الطلبات عند انقطاع الإنترنت. أخزّن المبيعات محليًا في SQLite وأزامنها مع PostgreSQL من خلال خدمة FastAPI تعمل داخل حاوية Docker على Railway.",
+        work_broost_desc: "المطعم يفضل شغال ويسجل أوردرات ويطبع فواتير حتى لو النت قطع. بخزّن المبيعات محلياً في SQLite، وأول ما النت يرجع بتتزامن أوتوماتيك مع PostgreSQL عبر FastAPI على Railway.",
         work_broost_m1_lbl: "المتجر",
         work_broost_m1_val: "Vercel",
-        work_broost_m2_lbl: "التخزين المحلي",
+        work_broost_m2_lbl: "الداتا المحلية",
         work_broost_m2_val: "SQLite",
-        work_broost_m3_lbl: "استضافة الواجهة البرمجية",
+        work_broost_m3_lbl: "استضافة الـ API",
         work_broost_m3_val: "Railway",
-        work_broost_m4_lbl: "قاعدة البيانات السحابية",
+        work_broost_m4_lbl: "الداتابيز السحابية",
         work_broost_m4_val: "Neon",
         offline: "الكاشير المحلي",
-        storefront: "المتجر الإلكتروني",
-        sync_orders: "مزامنة الطلبات",
-        shared_orders: "قاعدة البيانات السحابية",
-        services_title_main: "خدماتي",
-        service2_title: "البنية السحابية وDevOps",
-        service2_desc: "أنشر الخدمات على EC2 وخوادم Linux، وأضبط HTTPS باستخدام Caddy ونسخ قواعد البيانات إلى S3.",
-        service_monitor_title: "المراقبة والتنبيهات",
-        service_monitor_desc: "أجمع المقاييس عبر Prometheus والسجلات عبر Loki وأعرضها معًا في Grafana لتتبّع أسباب الأعطال.",
-        service3_title: "الأتمتة والمهام الخلفية",
-        service3_desc: "أطوّر خدمات Python لجدولة التنبيهات وإعادة المحاولات الفاشلة ومنع تكرار الرسائل.",
-        service1_title: "خدمات الويب والموبايل",
-        service1_desc: "أطوّر واجهات برمجية لتطبيقات الويب والموبايل، بما فيها التطبيقات التي تزامن بياناتها عند عودة الاتصال.",
-        collab_title_main: "تواصل معي",
-        footer_brand_desc: "مهندس بنية سحابية و DevOps من مصر.",
+        storefront: "موقع الطلبات",
+        sync_orders: "مزامنة الأوردرات",
+        shared_orders: "الداتابيز السحابية",
+        services_title_main: "بعمل إيه؟",
+        service2_title: "بنية سحابية و DevOps",
+        service2_desc: "برفع السيرفسز على EC2 وسيرفرات Linux، بظبط HTTPS بـ Caddy، وبعمل نسخ احتياطي مستمر لقواعد البيانات على S3.",
+        service_monitor_title: "مراقبة وتنبيهات",
+        service_monitor_desc: "بجمع الـ Metrics بـ Prometheus والـ Logs بـ Loki، وبعرضهم مع بعض في Grafana عشان نلقط أي مشكلة بسرعة.",
+        service3_title: "أتمتة ومهام خلفية",
+        service3_desc: "ببني خدمات Python تجدول التنبيهات، تعيد المحاولة لو فيه عطل، وتضمن إن مفيش رسالة تتكرر.",
+        service1_title: "باك إند للويب والموبايل",
+        service1_desc: "ببني APIs سريعة للويب والموبايل، بما فيها التطبيقات اللي بتشتغل أوفلاين وتزامن داتها لما النت يرجع.",
+        collab_title_main: "خلينا نتكلم",
+        footer_brand_desc: "مهندس Cloud و DevOps من مصر.",
         footer_copy_btn: "نسخ",
-        footer_sub_btn: "راسلني",
+        footer_sub_btn: "إيميل",
         footer_col_pages: "الصفحات",
         footer_col_projects: "المشاريع",
-        footer_col_socials: "الحسابات",
+        footer_col_socials: "حساباتي",
         footer_copy: "© 2026 عبدالمنعم خالد",
-        toast_email_copied: "تم نسخ البريد الإلكتروني!"
+        toast_email_copied: "تم نسخ الإيميل!"
     }
 };
 
@@ -344,10 +344,10 @@ highlightSection();
         {
             id: "dao-scans",
             title: { en: "DAO SCANS", ar: "منصة وتطبيق DAO SCANS" },
-            category: { en: "Linux hosting, S3 replication and CloudFront delivery", ar: "استضافة Linux ونسخ إلى S3 وتوزيع عبر CloudFront" },
+            category: { en: "Linux hosting, S3 replication and CloudFront delivery", ar: "استضافة Linux وباك أب على S3 وتوزيع صور بـ CloudFront" },
             archive: {
                 en: "Arabic manga reader for web and Android",
-                ar: "قراءة المانجا بالعربي على الويب وأندرويد",
+                ar: "منصة قراءة مانجا بالعربي للويب وأندرويد",
                 stack: "S3 · CloudFront"
             },
             year: "2026",
@@ -355,7 +355,7 @@ highlightSection();
             tags: ["AWS S3", "CloudFront", "Caddy", "systemd", "SQLite WAL", "Litestream", "Next.js", "TypeScript", "Expo / React Native", "Kotlin"],
             description: {
                 en: "I host the Arabic manga reader on a single Linux VPS. SQLite keeps reads and writes local, but a disk failure could take the database with it. I use S3 for off-site replication and CloudFront for chapter delivery.",
-                ar: "أستضيف منصة المانجا العربية على خادم Linux واحد. توفّر SQLite قراءة وكتابة محليّتين، لكن تعطل القرص قد يعرّض البيانات للفقد. لذلك أنسخ التغييرات إلى S3 وأوزّع صور الفصول عبر CloudFront."
+                ar: "بشغّل منصة المانجا على سيرفر Linux VPS واحد. SQLite مخلّية القراءة والكتابة سريعة جداً محلياً، بس عشان ما نضيعش الداتا لو الهارد حصله حاجة، ربطتها بـ S3 كباك أب لحظي ووزّعت صور الفصول عن طريق CloudFront."
             },
             features: {
                 en: [
@@ -365,25 +365,25 @@ highlightSection();
                     "The Next.js site handles memberships and discussions. The Expo app uses Kotlin modules for offline downloads and in-app updates."
                 ],
                 ar: [
-                    "ينسخ Litestream تغييرات سجلّ SQLite إلى S3 كل 10 ثوانٍ، ما يتيح استعادة قاعدة البيانات على خادم آخر.",
-                    "يتولّى Caddy اتصالات HTTPS. أدير الموقع ومستورد الفصول والمهام المجدولة وإطار الإعلانات وLitestream كخمس خدمات مستقلة عبر systemd.",
-                    "يقرأ CloudFront الملفات الخاصة من S3 عبر Origin Access Control، ويحصل الموقع وتطبيق أندرويد على روابط موقّعة.",
-                    "يدير موقع Next.js العضويات والنقاشات، ويستخدم تطبيق Expo وحدات Kotlin لتنزيل الفصول للقراءة دون إنترنت وتحديث التطبيق."
+                    "Litestream بينسخ تغييرات SQLite على S3 كل 10 ثواني، يعني لو السيرفر وقع نقدر نرجّع الداتابيز على سيرفر تاني بسهولة.",
+                    "Caddy ماسك شهادات HTTPS أوتوماتيك، ومقسّم الموقع والـ importer والمهام المجدولة والإعلانات و Litestream لـ 5 خدمات systemd منفصلة.",
+                    "CloudFront بيقرا ملفات S3 الخاصة عن طريق OAC، والموقع وتطبيق أندرويد بياخدوا روابط موقّعة مؤمّنة.",
+                    "موقع Next.js فيه العضويات والمجتمع، وتطبيق Expo فيه موديلات Kotlin لتحميل الفصول أوفلاين وتحديث التطبيق من جواه."
                 ]
             },
             demoUrl: "https://daoscans.com",
-            demoLabel: { en: "Visit Live Site", ar: "زيارة الموقع" },
+            demoLabel: { en: "Visit Live Site", ar: "افتح الموقع" },
             githubUrl: null,
-            visibilityNote: { en: "Private Production Repo", ar: "كود خاص · شغّال فعلياً" }
+            visibilityNote: { en: "Private Production Repo", ar: "كود خاص · شغّال لايف" }
         },
         {
             id: "tazkarti",
-            title: { en: "Tazkarti Monitor", ar: "بوت مراقبة تذكرتي" },
-            category: { en: "Ticket alerts on AWS EC2", ar: "نظام مراقبة فتح حجز التذاكر كل ثانية على AWS EC2" },
+            title: { en: "Tazkarti Monitor", ar: "مراقب تذكرتي" },
+            category: { en: "Ticket alerts on AWS EC2", ar: "تنبيهات فتح حجز التذاكر على AWS EC2" },
             archive: {
                 title: { ar: "مراقب تذكرتي" },
                 en: "Telegram alerts when match tickets go on sale",
-                ar: "تنبيهات تيليجرام عند فتح حجز تذاكر المباريات",
+                ar: "تنبيهات تيليجرام أول ما تذاكر الماتشات تفتح",
                 stack: "EC2 · PostgreSQL"
             },
             year: "2026",
@@ -391,7 +391,7 @@ highlightSection();
             tags: ["AWS EC2", "systemd", "Python", "PostgreSQL (Neon)", "Telegram Bot API", "Multi-Threading", "Unit Tests"],
             description: {
                 en: "I wanted a one-second check for new tickets without keeping a database running between matches. An EC2 worker watches Al Ahly, Zamalek and Egypt fixtures. Unchanged scans make no database queries, so Neon can suspend compute.",
-                ar: "كنت أحتاج إلى فحص التذاكر كل ثانية مع السماح لقاعدة البيانات بالدخول في وضع السكون بين المباريات. تتابع خدمة على EC2 مباريات الأهلي والزمالك ومنتخب مصر. عند غياب التغييرات لا تستعلم الخدمة عن قاعدة البيانات، فتستطيع Neon تعليق الحوسبة."
+                ar: "كنت عايز أفحص التذاكر كل ثانية من غير ما أسيب الداتابيز شغالة طول اليوم على الفاضي. خدمة على AWS EC2 بتتابع ماتشات الأهلي والزمالك ومنتخب مصر، وطول ما مفيش جديد مش بتكلم الداتابيز خالص فـ Neon بتنام وتوفّر موارد."
             },
             features: {
                 en: [
@@ -401,24 +401,24 @@ highlightSection();
                     "The 91 unit and PostgreSQL integration tests cover concurrent scans, duplicate notifications, idle connections and recovery after a crash."
                 ],
                 ar: [
-                    "أشغّل خدمة Python عبر systemd. تنتهي كل عملية فحص قبل بدء التالية، وتنتظر الخدمة المدة التي يحدّدها الخادم عبر Retry-After.",
-                    "عند فتح الحجز يصل التنبيه فورًا إلى قناة تيليجرام الخاصة. يحتفظ طابور PostgreSQL بتنبيه القناة العامة لمدة تتراوح بين دقيقة و10 دقائق.",
-                    "أستطيع من تيليجرام تغيير موعد الرسالة أو إلغاء إرسالها، وتصلني تنبيهات عند تعطّل الخدمة أو عودتها للعمل.",
-                    "تشمل الاختبارات الـ91 اختبارات وحدات وتكامل مع PostgreSQL لفحص التزامن وتكرار الرسائل والاتصالات وقت الخمول والتعافي بعد التوقف."
+                    "الخدمة شغالة بـ Python على systemd؛ كل فحص يخلص قبل ما اللي بعده يبدأ وبتحترم Retry-After لو الموقع بطّأ.",
+                    "أول ما الحجز يفتح، التنبيه بيطير فوراً للقناة الخاصة، وطابور PostgreSQL بيأجّل إشعار القناة العامة من دقيقة لـ 10 دقايق.",
+                    "بقدر من تيليجرام أعدّل معاد أي رسالة أو أبعتها فوراً أو أمسحها، وبتجيلي تنبيهات لو حصل أي عطل أو لما يرجع يشتغل.",
+                    "متغطي بـ 91 اختبار (Unit + PostgreSQL Integration) بيختبروا التزامن ومنع التكرار والتعافي بعد أي توقف."
                 ]
             },
             demoUrl: "https://t.me/tazkaarti",
             demoLabel: { en: "Telegram Channel", ar: "قناة تيليجرام" },
             githubUrl: null,
-            visibilityNote: { en: "Private Production Repo", ar: "كود خاص · شغّال فعلياً" }
+            visibilityNote: { en: "Private Production Repo", ar: "كود خاص · شغّال لايف" }
         },
         {
             id: "intelliqos",
             title: { en: "IntelliQoS", ar: "بوابة IntelliQoS الذكية" },
-            category: { en: "Linux traffic control and monitoring", ar: "راوتر ذكي وبوابة جودة شبكة بـ Linux eBPF/TC" },
+            category: { en: "Linux traffic control and monitoring", ar: "تنظيم ترافيك الشبكة والمراقبة على Linux" },
             archive: {
                 en: "Linux gateway that prioritizes network traffic",
-                ar: "بوابة لإدارة الشبكة وتحديد أولوية الاتصال",
+                ar: "بوابة Linux بتدي أولوية للألعاب والمكالمات في الشبكة",
                 stack: "eBPF · Grafana"
             },
             year: "2026",
@@ -426,7 +426,7 @@ highlightSection();
             tags: ["Linux eBPF", "TC", "Docker", "Prometheus", "Grafana", "Loki", "Alertmanager", "Python", "FastAPI", "PostgreSQL", "Flutter / Dart"],
             description: {
                 en: "Traffic control needs access to the Linux kernel. I keep those privileges in a host service and run the API in Docker. The API reads traffic statistics through a Unix socket.",
-                ar: "يتطلب التحكم في حركة الشبكة صلاحيات على مستوى نواة Linux. حصرت هذه الصلاحيات في خدمة تعمل على الخادم وشغّلت الواجهة البرمجية داخل Docker لقراءة الإحصاءات عبر مقبس Unix."
+                ar: "التحكم في الترافيك محتاج صلاحيات على مستوى نواة Linux، فحطيت الصلاحيات دي في خدمة على السيرفر نفسه وشغّلت الـ API جوا Docker بتقرا الإحصائيات عن طريق Unix socket بأمان."
             },
             features: {
                 en: [
@@ -436,10 +436,10 @@ highlightSection();
                     "The Flutter app shows device priorities, bandwidth rules and latency."
                 ],
                 ar: [
-                    "تستخدم خدمة systemd تقنيتَي eBPF وLinux Traffic Control لتحديد الأولوية من حجم الحزم ومعدلها دون فحص محتواها.",
-                    "أشغّل FastAPI وPostgreSQL وNginx عبر Docker Compose، مع منح FastAPI صلاحية القراءة فقط من المقبس.",
-                    "أجمع المقاييس عبر Prometheus والسجلات عبر Loki، وأتابعها في Grafana وأدير التنبيهات عبر Alertmanager.",
-                    "يعرض تطبيق Flutter أولويات الأجهزة وقواعد توزيع السرعة وزمن الاستجابة."
+                    "خدمة systemd بتستخدم eBPF و Linux Traffic Control عشان تدي أولوية للترافيك من حجم الحزم ومعدّلها بس من غير ما تقرا محتوى التصفح.",
+                    "Docker Compose بيشغّل FastAPI و PostgreSQL و Nginx، و FastAPI ليه صلاحية قراءة بس من الـ Unix socket.",
+                    "الـ Metrics على Prometheus، اللوجز على Loki، الداشبورد على Grafana، والتنبيهات على Alertmanager.",
+                    "تطبيق Flutter بيعرض أولوية الأجهزة، حدود السرعة، والـ Latency لايف."
                 ]
             },
             demoUrl: null,
@@ -449,10 +449,10 @@ highlightSection();
         {
             id: "broost",
             title: { en: "Broost POS", ar: "نظام كاشير ومتجر Broost POS" },
-            category: { en: "Offline orders and cloud sync", ar: "نظام كاشير مطعم هجين ومنصة طلب أونلاين" },
+            category: { en: "Offline orders and cloud sync", ar: "كاشير أوفلاين ومزامنة أونلاين للمطاعم" },
             archive: {
                 en: "Offline cash register with online order sync",
-                ar: "كاشير يزامن الطلبات عند عودة الإنترنت",
+                ar: "كاشير يشتغل أوفلاين ويزامن الأوردرات لما النت يرجع",
                 stack: "FastAPI · Railway"
             },
             year: "2026",
@@ -460,7 +460,7 @@ highlightSection();
             tags: ["Docker", "Railway", "Vercel", "PostgreSQL (Neon)", "Python", "FastAPI", "SQLite", "Cloudinary", "80mm Thermal"],
             description: {
                 en: "A restaurant needs to take orders and print receipts even during an internet outage. I kept both operations on the Windows register and used a cloud API to sync with the online store.",
-                ar: "يحتاج المطعم إلى تسجيل الطلبات وطباعة الفواتير حتى عند انقطاع الإنترنت. أبقيت العمليتين على جهاز الكاشير بنظام Windows واستخدمت واجهة سحابية للمزامنة مع المتجر الإلكتروني."
+                ar: "المطعم مينفعش يوقف شغل ولا طباعة فواتير لو النت قطع، فخلّيت الشغل الأساسي شغال محلياً على جهاز الكاشير (Windows)، وربطته بـ Cloud API يزامن كل حاجة مع موقع الطلبات."
             },
             features: {
                 en: [
@@ -470,80 +470,80 @@ highlightSection();
                     "Staff can reprint completed orders without changing the original invoice."
                 ],
                 ar: [
-                    "يحفظ برنامج الكاشير المكتوب بلغة Python الطلبات في SQLite محليًا ويطبع فواتير بعرض 80 مم للمطبخ والعملاء.",
-                    "عند عودة الاتصال، تزامن خدمة FastAPI داخل حاوية على Railway القوائم والطلبات مع Neon PostgreSQL.",
-                    "تستضيف Vercel المتجر ولوحة الإدارة، وتُحفظ صور إيصالات التحويل على Cloudinary.",
-                    "يستطيع الموظفون إعادة طباعة فواتير الطلبات المكتملة دون تعديلها."
+                    "برنامج الكاشير بـ Python بيسجل الأوردرات محلياً في SQLite وبيطبع فواتير حرارية 80 مم للمطبخ والعميل.",
+                    "أول ما النت يرجع، حاوية FastAPI على Railway بتزامن المنيو والأوردرات مع Neon PostgreSQL.",
+                    "الموقع ولوحة الأدمن مرفوعين على Vercel، وصور تحويلات المحافظ بتتحفظ على Cloudinary.",
+                    "الكاشير يقدر يعيد طباعة أي فاتورة قديمة من غير ما يقدر يعدّل في أرقامها."
                 ]
             },
             demoUrl: "https://broost-three.vercel.app",
-            demoLabel: { en: "Live Storefront", ar: "الموقع المباشر" },
+            demoLabel: { en: "Live Storefront", ar: "افتح الموقع" },
             githubUrl: "https://github.com/men3emkhaled/broost"
         },
         {
             id: "znu",
-            title: { en: "ZNU ACADEMIC PORTAL", ar: "البوابة الأكاديمية لجامعة الزقازيق الأهلية" },
-            category: { en: "University portal with Docker Compose", ar: "منصة جامعية متكاملة داخل حاويات Docker" },
+            title: { en: "ZNU Academic Portal", ar: "بوابة جامعة الزقازيق الأهلية" },
+            category: { en: "University portal with Docker Compose", ar: "منصة جامعية متكاملة داخل Docker" },
             archive: {
                 title: { en: "ZNU Academic Portal", ar: "بوابة جامعة الزقازيق الأهلية" },
                 en: "Course registration, timetables and quizzes",
-                ar: "تسجيل المقررات والجداول والاختبارات",
+                ar: "تسجيل مواد وجداول واختبارات للطلاب والدكاترة",
                 stack: "Docker · Node.js"
             },
             year: "2026",
             categories: ["Web", "Mobile", "DevOps"],
             tags: ["JavaScript", "Node.js", "React", "PostgreSQL", "Docker Compose", "JWT / OAuth", "Mobile App"],
             description: {
-                en: "A containerized academic portal built for Zagazig National University serving three distinct role hubs (Admin, Lecturer, and Student) alongside course registration, timetables, quizzes, internship workflows, and localized error handling. The live university deployment is currently private; full source is available on GitHub.",
-                ar: "بوابة أكاديمية متكاملة داخل حاويات Docker تخدم ثلاث بوابات رئيسية (الإدارة، أعضاء هيئة التدريس، والطلاب) لإدارة المقررات والجداول والاختبارات وواجهات التدريب. النشر الجامعي المباشر خاص حالياً والكود متاح على GitHub."
+                en: "A containerized university portal built for Zagazig National University with separate Admin, Lecturer, and Student hubs for registration, timetables, quizzes, and internships. The university deployment is private; the source is open on GitHub.",
+                ar: "منصة أكاديمية متكاملة لجامعة الزقازيق الأهلية شغالة جوا Docker، فيها 3 بوابات منفصلة (إدارة، دكاترة، طلاب) لتسجيل المواد والجداول والاختبارات والتدريب. الموقع الجامعي برايفت دلوقتي، بس الكود مفتوح على GitHub."
             },
             features: {
                 en: [
-                    "Fully containerized Docker & Docker Compose environments for dev, staging, and production.",
-                    "Three role-based portals (Admin, Faculty, Student) with dark-mode polish and user-friendly localized auth handling.",
-                    "Automated PostgreSQL schema setup, timetable scheduling, quizzes, and internship management module.",
-                    "Accompanied by web and mobile client modules under a single cohesive repository."
+                    "Docker Compose setups for local development, staging, and production.",
+                    "Three role-based portals (Admin, Faculty, Student) with dark mode and clear error handling.",
+                    "Automated PostgreSQL schema setup, timetable scheduling, quizzes, and internship tracking.",
+                    "Web and mobile clients organized under one repository."
                 ],
                 ar: [
-                    "بيئات Docker و Docker Compose كاملة للتطوير والاختبار والإنتاج.",
-                    "ثلاث لوحات تحكم حسب الصلاحية (إدارة، محاضر، طالب) مع دعم الوضع الليلي ورسائل خطأ واضحة.",
-                    "تهيئة تلقائية لقاعدة PostgreSQL وإدارة الجداول الدراسية والاختبارات والتدريب الصيفي.",
-                    "تطبيقات ويب وموبايل متكاملة ضمن منظومة واحدة."
+                    "إعدادات Docker Compose جاهزة للتطوير والـ Staging والبرودكشن.",
+                    "3 بوابات بصلاحيات مختلفة (إدارة، دكتور، طالب) مع Dark Mode ورسائل خطأ واضحة.",
+                    "تهيئة أوتوماتيك لـ PostgreSQL مع الجداول الدراسية والاختبارات ومتابعة التدريب.",
+                    "ويب وموبايل متجمعين في منظومة واحدة سهلة التشغيل."
                 ]
             },
             demoUrl: null,
             githubUrl: "https://github.com/men3emkhaled/academic-portal",
-            visibilityNote: { en: "Private University Deployment · Open Source", ar: "النشر الجامعي خاص · الكود مفتوح" }
+            visibilityNote: { en: "Private Deployment · Open Source", ar: "الموقع خاص · الكود مفتوح" }
         },
         {
             id: "agent-assistant",
-            title: { en: "AGENT ASSISTANT", ar: "إضافة Agent Assistant لـ VS Code" },
-            category: { en: "AI Expert Personas & Quota Management VS Code Extension", ar: "إضافة VS Code لإدارة حسابات ومهارات الذكاء الاصطناعي" },
+            title: { en: "Agent Assistant", ar: "إضافة Agent Assistant" },
+            category: { en: "AI personas and quota manager for VS Code", ar: "إضافة VS Code لإدارة حسابات ومهارات الـ AI" },
             archive: {
                 title: { en: "Agent Assistant", ar: "Agent Assistant" },
                 en: "Manage AI assistants and usage limits in VS Code",
-                ar: "إدارة المساعدين وحدود الاستخدام في VS Code",
+                ar: "إدارة حسابات ومهارات الذكاء الاصطناعي من جوا VS Code",
                 stack: "TypeScript · VS Code"
             },
             year: "2026",
             categories: ["AI & Tools", "Automation"],
             tags: ["TypeScript", "VS Code API", "Open VSX", "AI Agents", "Prompt Skills", "Developer Tools"],
             description: {
-                en: "A published Open VSX extension built for AI-assisted engineering workflows. Manages multiple AI accounts and balances directly from the VS Code sidebar and injects persistent expert skills across GEMINI.md, CLAUDE.md, and .cursorrules.",
-                ar: "إضافة منشورة على متجر Open VSX لتنظيم وتسريع التطوير بمساعدة الذكاء الاصطناعي. تدير الحسابات والأرصدة من الشريط الجانبي لـ VS Code وتحقن مهارات الخبراء تلقائياً في GEMINI.md و CLAUDE.md و .cursorrules."
+                en: "A VS Code extension published on Open VSX for AI-assisted development. It tracks multiple AI accounts and usage limits in the sidebar and writes persistent skills into GEMINI.md, CLAUDE.md, and .cursorrules.",
+                ar: "إضافة لـ VS Code منشورة على Open VSX بتسهّل الشغل مع أدوات الذكاء الاصطناعي. بتابع منها الحسابات والـ Quota من الشريط الجانبي، وبتكتب مهاراتك وتعليماتك أوتوماتيك في GEMINI.md و CLAUDE.md و .cursorrules."
             },
             features: {
                 en: [
-                    "Published on Open VSX with a built-in skills marketplace and custom project skills manager.",
-                    "Persistent instruction injection into GEMINI.md, CLAUDE.md, .cursorrules, and workspace settings.",
-                    "Real-time multi-account status tracking and one-click switching inside VS Code.",
-                    "Automatic skill restoration on editor startup with sub-50ms file updates."
+                    "Published on Open VSX with a built-in skills marketplace and custom project skills.",
+                    "Writes persistent instructions into GEMINI.md, CLAUDE.md, .cursorrules, and workspace settings.",
+                    "Tracks multiple accounts and lets you switch with one click inside VS Code.",
+                    "Restores active skills automatically on startup in under 50ms."
                 ],
                 ar: [
-                    "منشورة رسمياً على Open VSX مع متجر مهارات ومدير مهارات مخصص لكل مشروع.",
-                    "حقن تلقائي ومستمر للتعليمات في GEMINI.md و CLAUDE.md و .cursorrules.",
-                    "متابعة فورية لعدة حسابات والتبديل بينها بنقرة واحدة داخل VS Code.",
-                    "استعادة تلقائية للمهارات عند فتح المحرر بدون تدخل يدوي."
+                    "منشورة فعلياً على Open VSX وفيها متجر مهارات ومهارات مخصصة لكل مشروع.",
+                    "بتكتب التعليمات تلقائياً في GEMINI.md و CLAUDE.md و .cursorrules وإعدادات المشروع.",
+                    "بتابع أكتر من حساب وتبدّل بينهم بضغطة واحدة من جوا VS Code.",
+                    "بترجّع المهارات الشغالة أوتوماتيك أول ما تفتح المحرر في أقل من 50 مللي ثانية."
                 ]
             },
             demoUrl: "https://open-vsx.org/extension/Men3emkhaled/agent-assistant",
@@ -552,33 +552,33 @@ highlightSection();
         },
         {
             id: "socialdownloader",
-            title: { en: "SOCIAL DOWNLOADER BOT", ar: "بوت تحميل فيديوهات السوشيال ميديا" },
-            category: { en: "High-Speed yt-dlp Telegram Media Bot", ar: "بوت تيليجرام سريع لتحميل الوسائط بـ yt-dlp" },
+            title: { en: "Social Downloader Bot", ar: "بوت تحميل الفيديوهات" },
+            category: { en: "Containerized yt-dlp Telegram bot", ar: "بوت تيليجرام خفيف لتحميل الفيديوهات بـ yt-dlp" },
             archive: {
                 title: { en: "Social Downloader", ar: "بوت تحميل الفيديوهات" },
                 en: "Save videos from social networks via Telegram",
-                ar: "حفظ مقاطع مواقع التواصل عبر تيليجرام",
+                ar: "تحميل فيديوهات فيسبوك وتيك توك وإنستجرام من تيليجرام",
                 stack: "Python · yt-dlp"
             },
             year: "2026",
             categories: ["Automation", "DevOps"],
             tags: ["Python", "Telegram Bot", "yt-dlp", "Docker", "PostgreSQL (Neon)", "Railway"],
             description: {
-                en: "A lightweight, containerized Telegram bot for downloading videos across Facebook, TikTok, Instagram, and 1,000+ yt-dlp supported sites, featuring automatic post-send file cleanup and Neon PostgreSQL user tracking.",
-                ar: "بوت تيليجرام خفيف داخل Docker لتحميل الفيديوهات من فيسبوك وتيك توك وإنستجرام وأكثر من 1000 موقع عبر yt-dlp، مع حذف تلقائي فوري للملفات بعد الإرسال وحفظ المستخدمين في Neon PostgreSQL."
+                en: "A lightweight Dockerized Telegram bot for downloading videos from Facebook, TikTok, Instagram, and 1,000+ yt-dlp sites, with automatic file cleanup after delivery and Neon PostgreSQL user tracking.",
+                ar: "بوت تيليجرام خفيف جوا Docker بيحمّل فيديوهات من فيسبوك وتيك توك وإنستجرام وأكتر من 1000 موقع بـ yt-dlp، بيمسح الملفات أوتوماتيك بعد ما يبعتها عشان المساحة، وبيحفظ بيانات المستخدمين في Neon PostgreSQL."
             },
             features: {
                 en: [
-                    "Broad platform coverage powered by yt-dlp with clean Docker packaging.",
-                    "Automatic post-delivery file cleanup keeping container disk usage near zero.",
-                    "Neon PostgreSQL persistence for user management and usage statistics.",
-                    "Optimized for low-memory Railway & VPS container deployments."
+                    "Powered by yt-dlp and packaged cleanly in Docker.",
+                    "Deletes downloaded files right after sending to keep disk usage near zero.",
+                    "Stores user records and stats in Neon PostgreSQL.",
+                    "Lightweight enough to run smoothly on small Railway or VPS containers."
                 ],
                 ar: [
-                    "دعم واسع للمنصات بفضل yt-dlp مع تغليف Docker جاهز للنشر.",
-                    "مسح تلقائي للملفات بعد الإرسال مباشرة للحفاظ على مساحة الخادم.",
-                    "تخزين بيانات المستخدمين والإحصائيات في قاعدة Neon PostgreSQL.",
-                    "خفيف جداً ومهيأ للتشغيل على Railway أو أي VPS."
+                    "شغال بـ yt-dlp ومتجهز جوا Docker للنشر السريع.",
+                    "بيمسح الفيديوهات فور الإرسال عشان السيرفر ما يتمليش.",
+                    "بيسجل المستخدمين والإحصائيات في Neon PostgreSQL.",
+                    "خفيف جداً ويشتغل مرتاح على أي سيرفر صغير أو Railway."
                 ]
             },
             demoUrl: null,
@@ -680,8 +680,8 @@ highlightSection();
                 `;
             }).join('')
             : `<div class="archive-empty">
-                    <p>${ar ? 'لا توجد مشاريع مطابقة للبحث.' : 'No projects match your search.'}</p>
-                    <button type="button" data-reset-archive>${ar ? 'عرض كل المشاريع' : 'Show all projects'}</button>
+                    <p>${ar ? 'مفيش مشاريع مطابقة للي بتدوّر عليه.' : 'No projects match your search.'}</p>
+                    <button type="button" data-reset-archive>${ar ? 'اعرض كل المشاريع' : 'Show all projects'}</button>
                </div>`;
         list.parentElement.scrollTop = 0;
         list.querySelector('[data-reset-archive]')?.addEventListener('click', () => {
@@ -716,8 +716,8 @@ highlightSection();
                         <div class="archive-search-container">
                             <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5"/></svg>
                             <input type="text" id="archive-search-input" class="archive-search-input" autocomplete="off"
-                                aria-label="${ar ? 'ابحث في المشاريع' : 'Search projects'}"
-                                placeholder="${ar ? 'ابحث عن مشروع أو تقنية' : 'Search projects or tools'}"
+                                aria-label="${ar ? 'دوّر في المشاريع' : 'Search projects'}"
+                                placeholder="${ar ? 'دوّر على مشروع أو أداة...' : 'Search projects or tools'}"
                                 value="${escapeHtml(state.searchQuery)}">
                             <button type="button" class="search-clear" aria-label="${ar ? 'مسح البحث' : 'Clear search'}" hidden>×</button>
                         </div>
@@ -807,7 +807,7 @@ highlightSection();
                                 ${proj.tags.map(t => `<span class="drawer-tag">${escapeHtml(t)}</span>`).join('')}
                             </div>
                             <p class="drawer-desc">${escapeHtml(proj.description[lang])}</p>
-                            <h3 class="drawer-features-title">${lang === 'ar' ? 'كيف يعمل المشروع' : 'How it works'}</h3>
+                            <h3 class="drawer-features-title">${lang === 'ar' ? 'المشروع شغال إزاي؟' : 'How it works'}</h3>
                             <ul class="drawer-features-list">
                                 ${proj.features[lang].map(f => `<li>${escapeHtml(f)}</li>`).join('')}
                             </ul>
